@@ -132362,5 +132362,47 @@
     "source": "Hacker News (front)",
     "first_seen": "2026-11-28T17:14:00.381322+00:00",
     "published": "2026-11-27T03:10:19+00:00"
+  },
+  "https://www.phoronix.com/news/SquashFS-AI-Patches": {
+    "title": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
+    "source": "Phoronix",
+    "first_seen": "2026-11-29T01:43:42.107000+00:00",
+    "published": "2026-11-28T21:35:02+00:00"
+  },
+  "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes": {
+    "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+    "source": "The New Stack",
+    "first_seen": "2026-11-29T01:43:42.107000+00:00",
+    "published": "2026-11-28T20:51:19+00:00"
+  },
+  "https://www.phoronix.com/news/FreeBSD-15.2-RC1": {
+    "title": "FreeBSD 15.2-RC1 Brings Last Minute Fixes",
+    "source": "Phoronix",
+    "first_seen": "2026-11-29T01:43:42.107000+00:00",
+    "published": "2026-11-28T20:14:04+00:00"
+  },
+  "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video": {
+    "title": "Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs",
+    "source": "Phoronix",
+    "first_seen": "2026-11-29T01:43:42.107000+00:00",
+    "published": "2026-11-28T19:11:01+00:00"
+  },
+  "https://www.construction-physics.com/p/reading-list-11282026": {
+    "title": "Reading List 11/28/2026",
+    "source": "Construction Physics",
+    "first_seen": "2026-11-29T01:43:42.107000+00:00",
+    "published": "2026-11-28T18:16:29+00:00"
+  },
+  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": {
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "source": "Simon Willison",
+    "first_seen": "2026-11-29T01:43:42.107000+00:00",
+    "published": "2026-11-28T17:45:40+00:00"
+  },
+  "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": {
+    "title": "datasette-charts-pie 0.1a0",
+    "source": "Simon Willison",
+    "first_seen": "2026-11-29T01:43:42.107000+00:00",
+    "published": "2026-11-28T06:28:23+00:00"
   }
 }
