@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T13:42:43Z",
+  "generated_at": "2026-11-29T14:44:30Z",
   "count": 152,
   "results": [
     {
@@ -923,16 +923,6 @@
       "rank": 92
     },
     {
-      "name": "Bedgebury Pinetum",
-      "raw_name": "Bedgebury Pinetum Parkrun",
-      "osm_type": "relation",
-      "osm_id": 16224126,
-      "perimeter_m": 4466.6,
-      "area_m2": 143753.5,
-      "Q": 0.0905,
-      "rank": 93
-    },
-    {
       "name": "Catton",
       "raw_name": "Catton Parkrun",
       "osm_type": "relation",
@@ -940,6 +930,16 @@
       "perimeter_m": 5146.9,
       "area_m2": 189175.2,
       "Q": 0.0897,
+      "rank": 93
+    },
+    {
+      "name": "Bedgebury Pinetum",
+      "raw_name": "Bedgebury Pinetum Parkrun",
+      "osm_type": "relation",
+      "osm_id": 16224126,
+      "perimeter_m": 4472.5,
+      "area_m2": 142397.1,
+      "Q": 0.0895,
       "rank": 94
     },
     {
