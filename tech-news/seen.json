@@ -132578,5 +132578,173 @@
     "source": "Hacker News (front)",
     "first_seen": "2026-11-29T17:14:45.582681+00:00",
     "published": "2026-11-28T20:07:37+00:00"
+  },
+  "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4": {
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-30T00:53:27+00:00"
+  },
+  "https://simonwillison.net/2026/Nov/29/lennys-podcast": {
+    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "source": "Simon Willison",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:58:09+00:00"
+  },
+  "https://ache.one/notes/the-us-lock-of-the-web": {
+    "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:54:57+00:00"
+  },
+  "https://lwn.net/Articles/1110302": {
+    "title": "Kernel prepatch 7.4-rc5",
+    "source": "LWN.net",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:44:31+00:00"
+  },
+  "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
+    "title": "Claude and I found a dwarf planet candidate",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:39:37+00:00"
+  },
+  "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios": {
+    "title": "Porting Old Llamasoft Games to iOS",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:37:49+00:00"
+  },
+  "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions": {
+    "title": "Cyanobacterium can adapt to simulated Martian conditions",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:36:54+00:00"
+  },
+  "https://kudmitry.com/articles/self-hosted-software-development-factory": {
+    "title": "Self-hosted software development factory",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:36:19+00:00"
+  },
+  "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html": {
+    "title": "Increased Capacity Amplifies Direction",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:32:07+00:00"
+  },
+  "https://radar.cloudflare.com/post-quantum": {
+    "title": "Post-Quantum Encryption Adoption",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:31:48+00:00"
+  },
+  "https://github.com/oxydizer/rediwm": {
+    "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:12:16+00:00"
+  },
+  "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious": {
+    "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:03:10+00:00"
+  },
+  "https://bannedfromgoogle.com": {
+    "title": "Banned from Google?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T23:02:27+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.4-rc5-Released": {
+    "title": "Linux 7.4-rc5 Released: \"Another Huge RC\" With All The AI Activity",
+    "source": "Phoronix",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T22:38:25+00:00"
+  },
+  "https://simonwillison.net/2026/Nov/29/sqlite-utils": {
+    "title": "sqlite-utils 4.2.2",
+    "source": "Simon Willison",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T22:28:22+00:00"
+  },
+  "https://vedder.io/misc/end_of_robot_learning.html": {
+    "title": "The End of Robot Learning and the Last Research Agenda",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T21:48:10+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc": {
+    "title": "Linux Overhauls Documentation For Reporting Kernel Security Bugs",
+    "source": "Phoronix",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T21:02:56+00:00"
+  },
+  "https://twitter.com/AndrewCurran_/status/2127127873802911864": {
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T19:54:02+00:00"
+  },
+  "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox": {
+    "title": "Why I can't sell you a €1 email inbox",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T18:35:02+00:00"
+  },
+  "https://ailately.com/articles/chip-smuggling-route-to-china": {
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T18:28:11+00:00"
+  },
+  "https://dynomight.net/thanks-6": {
+    "title": "Underrated reasons to be thankful VI",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T18:03:47+00:00"
+  },
+  "https://www.phoronix.com/news/NVDRIVER-0.1": {
+    "title": "AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals",
+    "source": "Phoronix",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T17:58:10+00:00"
+  },
+  "https://idw-online.de/en/news881452": {
+    "title": "Microplastics in household dust",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T17:48:42+00:00"
+  },
+  "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego": {
+    "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
+    "source": "ByteByteGo",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T17:26:33+00:00"
+  },
+  "https://www.expressvpn.com/research/2billion-credentials-exposed": {
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T17:26:09+00:00"
+  },
+  "https://arxiv.org/abs/2611.27425": {
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T17:12:02+00:00"
+  },
+  "https://bencane.com/posts/2026-11-25-failover-often": {
+    "title": "If you want failover to work well, use it often",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-29T17:02:54+00:00"
+  },
+  "https://simonwillison.net/2026/Nov/28/datasette-charts": {
+    "title": "datasette-charts 0.5a0",
+    "source": "Simon Willison",
+    "first_seen": "2026-11-30T02:17:24.011139+00:00",
+    "published": "2026-11-28T02:50:55+00:00"
   }
 }
