@@ -134876,5 +134876,353 @@
     "source": "OpenAI Blog",
     "first_seen": "2026-12-04T08:42:08.388965+00:00",
     "published": "2026-12-03T08:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger": {
+    "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T17:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks": {
+    "title": "A guide to improve your brand safety",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T17:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre": {
+    "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T17:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent": {
+    "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T17:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel": {
+    "title": "Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:55:40+00:00"
+  },
+  "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve": {
+    "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:47:29+00:00"
+  },
+  "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects": {
+    "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
+    "source": "PyTorch Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:45:45+00:00"
+  },
+  "https://dmitryfrank.com/articles/ai_for_coding_in_2026": {
+    "title": "The spectrum between coding and vibe coding",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:33:53+00:00"
+  },
+  "https://www.phoronix.com/news/Bald-Linker": {
+    "title": "Bald: A New Linker With A New Claim To \"The World's Fastest Linker\"",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:09:00+00:00"
+  },
+  "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales": {
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "source": "Google Research",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:05:12+00:00"
+  },
+  "https://fasterik.net/blog/where-does-the-fourier-transform-come-from": {
+    "title": "Where Does the Fourier Transform Come From?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:03:22+00:00"
+  },
+  "https://github.com/weavon/weavon": {
+    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:03:19+00:00"
+  },
+  "https://blog.bytebytego.com/p/were-hiring-at-bytebytego": {
+    "title": "We're hiring at ByteByteGo",
+    "source": "ByteByteGo",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:02:11+00:00"
+  },
+  "https://an.dywa.ng/ecc.html": {
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:00:11+00:00"
+  },
+  "https://openai.com/index/expanding-ai-access-california-government": {
+    "title": "Expanding AI access for California’s public servants",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:00:00+00:00"
+  },
+  "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization": {
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "source": "NVIDIA Developer Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T16:00:00+00:00"
+  },
+  "https://hnjobs.mathieularose.com": {
+    "title": "HN Jobs Trends",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T15:57:57+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization": {
+    "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T15:47:36+00:00"
+  },
+  "https://cleanyour.tv": {
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T15:44:29+00:00"
+  },
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "source": "Hugging Face Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T15:30:06+00:00"
+  },
+  "https://www.phoronix.com/news/VKD3D-Proton-3.2": {
+    "title": "VKD3D-Proton 3.2 Released With DXIL-SPIRV Overhaul So More Of The New Games \"Just Work\"",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T15:18:07+00:00"
+  },
+  "https://tarides.com/blog/2026-11-26-wax": {
+    "title": "Wax: A User-Friendly Syntax for WebAssembly",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T15:12:21+00:00"
+  },
+  "https://lwn.net/Articles/1111121": {
+    "title": "[$] A step toward scatterlist removal",
+    "source": "LWN.net",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T14:51:46+00:00"
+  },
+  "https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver": {
+    "title": "AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T14:49:01+00:00"
+  },
+  "https://thenewstack.io/ai-coding-delivery-gap": {
+    "title": "Harvard studied 445 million work events. AI sped up coding, but not shipping.",
+    "source": "The New Stack",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T14:48:37+00:00"
+  },
+  "https://thenewstack.io/claude-code-400k-autocompact": {
+    "title": "Claude Code will now summarize your session at 400K tokens instead of 1M",
+    "source": "The New Stack",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T14:37:36+00:00"
+  },
+  "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j": {
+    "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T14:37:23+00:00"
+  },
+  "https://www.phoronix.com/news/Ubuntu-Unifying-Documentation": {
+    "title": "Ubuntu Working To Unify Its Desktop & Server OS Documentation",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T14:20:22+00:00"
+  },
+  "https://lwn.net/Articles/1111598": {
+    "title": "Security updates for Friday",
+    "source": "LWN.net",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T14:15:12+00:00"
+  },
+  "https://thenewstack.io/alibaba-qwen4-open-weights": {
+    "title": "Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens",
+    "source": "The New Stack",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T14:01:44+00:00"
+  },
+  "https://realpython.com/ai-news-weekly-2026-12-04": {
+    "title": "Amazon Releases a Giant Coding AI That Anyone Can Download",
+    "source": "Real Python",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T14:00:00+00:00"
+  },
+  "https://thenewstack.io/gemini-live-voice-coding": {
+    "title": "Google just gave Antigravity a voice. Here’s why developers will now talk to their codebase.",
+    "source": "The New Stack",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T13:59:21+00:00"
+  },
+  "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off": {
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T13:52:04+00:00"
+  },
+  "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai": {
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T13:35:38+00:00"
+  },
+  "https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5": {
+    "title": "Intel Nova Lake P's Xe3P Graphics Enabled-By-Default For Linux 7.5",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T13:26:26+00:00"
+  },
+  "https://teodordermendzhiev.com/writing/why-arent-we-working-less": {
+    "title": "Why Aren't We Working Less?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T13:21:58+00:00"
+  },
+  "https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events": {
+    "title": "OpenTelemetry-powered distributed tracing and Kubernetes events in OpenChoreo",
+    "source": "OpenTelemetry Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T13:14:46+00:00"
+  },
+  "https://www.phoronix.com/news/Vulkan-1.4.370": {
+    "title": "Vulkan 1.4.370 Debuts With Some Useful New Extensions",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T13:07:11+00:00"
+  },
+  "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies": {
+    "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+    "source": "Construction Physics",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T13:02:09+00:00"
+  },
+  "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit": {
+    "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T12:37:52+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore": {
+    "title": "CRI-O ended support for container-level restore",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T12:30:00+00:00"
+  },
+  "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html": {
+    "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+    "source": "Schneier on Security",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T12:02:30+00:00"
+  },
+  "https://realpython.com/quizzes/python-typer-cli": {
+    "title": "Quiz: Build a Command-Line To-Do App With Python and Typer",
+    "source": "Real Python",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T12:00:00+00:00"
+  },
+  "https://realpython.com/podcasts/rpp/321": {
+    "title": "The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE",
+    "source": "Real Python",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T12:00:00+00:00"
+  },
+  "https://neon.com/blog/rethinking-streaming-for-agents": {
+    "title": "Rethinking streaming for agents",
+    "source": "Neon Blog",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T12:00:00+00:00"
+  },
+  "https://www.gotpqc.com": {
+    "title": "Got PQC?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T11:50:20+00:00"
+  },
+  "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns": {
+    "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+    "source": "Stratechery",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T11:34:51+00:00"
+  },
+  "https://www.phoronix.com/news/WireGuard-v2-Development": {
+    "title": "WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T11:19:19+00:00"
+  },
+  "https://www.phoronix.com/news/Mir-2.32-Released": {
+    "title": "Mir 2.32 Allows Customizing Server-Side Decorations",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T11:11:22+00:00"
+  },
+  "https://www.phoronix.com/news/AMD-Zen-6-No-VMScape": {
+    "title": "New Linux Patch Confirms AMD Zen 6 CPUs Not Affected By VMScape",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T11:03:31+00:00"
+  },
+  "https://thenewstack.io/aws-strands-stash-context": {
+    "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
+    "source": "The New Stack",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T10:49:08+00:00"
+  },
+  "https://www.phoronix.com/news/The-Ur-Project-Takes-Shape": {
+    "title": "The Ur Project Begins Taking Shape For Linux Distro Led By Former Intel Clear Linux Dev",
+    "source": "Phoronix",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T10:44:11+00:00"
+  },
+  "https://www.timdbg.com/posts/dbgos-actor-model": {
+    "title": "An OS with no threads: The Actor Model",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T09:34:13+00:00"
+  },
+  "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html": {
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T09:15:31+00:00"
+  },
+  "https://tornikeo.com/avoiding-embarrassment": {
+    "title": "Avoiding embarrassment is getting expensive",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T07:29:18+00:00"
+  },
+  "https://plaintextaccounting.org": {
+    "title": "Plain Text Accounting",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T04:29:23+00:00"
+  },
+  "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/from-ecuador-to-india-katherines-journey-as-a-twu-trainer": {
+    "title": "From Ecuador to India: Katherine's journey as a TWU trainer",
+    "source": "ThoughtWorks",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T00:00:00+00:00"
+  },
+  "https://golangweekly.com/issues/627": {
+    "title": "PHP's Laravel framework comes to Go",
+    "source": "Golang Weekly",
+    "first_seen": "2026-12-04T17:30:01.640210+00:00",
+    "published": "2026-12-04T00:00:00+00:00"
   }
 }
