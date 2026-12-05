@@ -135224,5 +135224,257 @@
     "source": "Golang Weekly",
     "first_seen": "2026-12-04T17:30:01.640210+00:00",
     "published": "2026-12-04T00:00:00+00:00"
+  },
+  "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-05T01:56:13+00:00"
+  },
+  "https://tinybrowser.ericc.ch": {
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-05T01:48:41+00:00"
+  },
+  "https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver": {
+    "title": "NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities",
+    "source": "Phoronix",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-05T01:38:50+00:00"
+  },
+  "https://www.claymath.org/news/millennium-prize-problems-update": {
+    "title": "Millennium Prize Problems Update",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-05T01:15:34+00:00"
+  },
+  "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026": {
+    "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-05T01:08:51+00:00"
+  },
+  "https://echo.ls/dots-cwc": {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-05T00:32:42+00:00"
+  },
+  "https://replit.com/blog/encryption-y2k-moment": {
+    "title": "Encryption just had its Y2K moment. And Replit is ready.",
+    "source": "Replit Blog",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-05T00:00:00+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/4/talk-python": {
+    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T23:54:46+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/4/datasette-lite": {
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T23:34:10+00:00"
+  },
+  "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": {
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T22:28:51+00:00"
+  },
+  "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645": {
+    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T22:12:40+00:00"
+  },
+  "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html": {
+    "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+    "source": "Schneier on Security",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T22:03:12+00:00"
+  },
+  "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice": {
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T22:01:24+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon": {
+    "title": "Introducing AWS Credential Daemon",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T21:57:05+00:00"
+  },
+  "https://www.phoronix.com/news/Wine-12.0-rc1-Released": {
+    "title": "Wine 12.0-rc1 Released Following Last Minute Changes",
+    "source": "Phoronix",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T21:43:55+00:00"
+  },
+  "https://thenewstack.io/kubernetes-ai-agent-approvals": {
+    "title": "What keeps CTOs up at night? An AI agent’s next move.",
+    "source": "The New Stack",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T21:36:13+00:00"
+  },
+  "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems": {
+    "title": "Fair and adaptive admission control for multi-tenant systems",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T21:20:00+00:00"
+  },
+  "https://artificialanalysis.ai/models/minimax-m4": {
+    "title": "Minimax M4 Benchmarks on Artificial Analysis",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T20:35:27+00:00"
+  },
+  "https://thenewstack.io/rex-terminal-coding-agents": {
+    "title": "Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect",
+    "source": "The New Stack",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T20:28:55+00:00"
+  },
+  "https://www.phoronix.com/news/systemd-263-rc2": {
+    "title": "systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals",
+    "source": "Phoronix",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T19:55:22+00:00"
+  },
+  "https://github.com/needlestack/lest-c64": {
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T19:33:25+00:00"
+  },
+  "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+    "title": "Measuring model capabilities for pacing the frontier",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T19:32:35+00:00"
+  },
+  "https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver": {
+    "title": "TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters",
+    "source": "Phoronix",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T19:03:06+00:00"
+  },
+  "https://rust.facepunch.com/news/skin-deep": {
+    "title": "Rust (game) is being rewritten in C#",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:57:46+00:00"
+  },
+  "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search": {
+    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+    "source": "Meta Engineering",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:56:54+00:00"
+  },
+  "https://thenewstack.io/ai-development-speed-resilience": {
+    "title": "AI-driven development: How resilience and speed go hand-in-hand",
+    "source": "The New Stack",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:49:52+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/4/november": {
+    "title": "November sponsors-only newsletter",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:48:52+00:00"
+  },
+  "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc": {
+    "title": "Announcing TypeScript 7.1 RC",
+    "source": "MS TypeScript Blog",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:47:44+00:00"
+  },
+  "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9": {
+    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:28:08+00:00"
+  },
+  "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation": {
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:12:51+00:00"
+  },
+  "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp": {
+    "title": "How to read Unity Catalog Iceberg tables on GCP",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:10:00+00:00"
+  },
+  "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography": {
+    "title": "Docker and the move to post-quantum cryptography",
+    "source": "Docker Blog",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:07:50+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview": {
+    "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:03:27+00:00"
+  },
+  "https://spectrum.ieee.org/anthropic-ipo-security": {
+    "title": "Claude still falls for old jailbreak exploits",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:03:19+00:00"
+  },
+  "https://ritmps.github.io/chumps": {
+    "title": "Open Source Volumetric Capture",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:01:59+00:00"
+  },
+  "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks": {
+    "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:00:00+00:00"
+  },
+  "https://stratechery.com/2026/agent-questions": {
+    "title": "2026.49: Agent Questions",
+    "source": "Stratechery",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T18:00:00+00:00"
+  },
+  "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum": {
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T17:56:12+00:00"
+  },
+  "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models": {
+    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "source": "NVIDIA Developer Blog",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T17:49:23+00:00"
+  },
+  "https://blesswrong.com": {
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T17:48:54+00:00"
+  },
+  "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/a-career-without-a-script": {
+    "title": "A career without a script",
+    "source": "ThoughtWorks",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-05T02:42:18.052979+00:00",
+    "published": "2026-12-04T00:00:00+00:00"
   }
 }
