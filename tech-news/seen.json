@@ -135476,5 +135476,257 @@
     "source": "OpenAI Blog",
     "first_seen": "2026-12-05T02:42:18.052979+00:00",
     "published": "2026-12-04T00:00:00+00:00"
+  },
+  "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra": {
+    "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+    "source": "The New Stack",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T17:30:00+00:00"
+  },
+  "https://thenewstack.io/ai-agent-trust-gap": {
+    "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+    "source": "The New Stack",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T17:00:00+00:00"
+  },
+  "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic": {
+    "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+    "source": "ByteByteGo",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T16:30:58+00:00"
+  },
+  "https://thenewstack.io/review-decisions-not-diffs": {
+    "title": "Why are we still fighting agents over code review?",
+    "source": "The New Stack",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T16:30:00+00:00"
+  },
+  "https://www.phoronix.com/news/Wine-Staging-12.0-RC1": {
+    "title": "Wine-Staging 12.0-RC1 Released With Fix For DualSense Controllers",
+    "source": "Phoronix",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T15:45:21+00:00"
+  },
+  "https://mistral.ai/products/vibe": {
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T15:38:36+00:00"
+  },
+  "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada": {
+    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T15:34:07+00:00"
+  },
+  "https://thenewstack.io/claude-ship-verification-bottleneck": {
+    "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
+    "source": "The New Stack",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T15:30:00+00:00"
+  },
+  "https://thenewstack.io/claude-prompt-cache-costs": {
+    "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+    "source": "The New Stack",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T15:30:00+00:00"
+  },
+  "https://martinfowler.com/fragments/2026-12-05.html": {
+    "title": "Fragments: December  5",
+    "source": "Martin Fowler",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T14:40:00+00:00"
+  },
+  "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1": {
+    "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T14:34:08+00:00"
+  },
+  "https://journals.sagepub.com/doi/10.1177/10949968261487442": {
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T14:23:49+00:00"
+  },
+  "https://rlvrbook.com": {
+    "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T14:18:04+00:00"
+  },
+  "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe": {
+    "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T14:00:02+00:00"
+  },
+  "https://realpython.com/ai-benchmark-minimax-m4": {
+    "title": "MiniMax M4 Draws a Python Reading a Book",
+    "source": "Real Python",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T14:00:00+00:00"
+  },
+  "https://emi-h.com/articles/binary-lifting.html": {
+    "title": "Binary Lifting",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T13:50:59+00:00"
+  },
+  "https://www.catpassword.com": {
+    "title": "Website where an animated cat generates your password",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T13:49:49+00:00"
+  },
+  "https://kidger.site/thoughts/just-know-stuff": {
+    "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T13:36:57+00:00"
+  },
+  "https://github.com/eslint/eslint/discussions/21626": {
+    "title": "Why not rewrite ESLint in Rust?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T13:19:55+00:00"
+  },
+  "https://github.com/openai/mcpfs": {
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T13:06:08+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU": {
+    "title": "AMD Readies More GFX13/RDNA5 Enablement For Linux 7.5, Other Display Updates",
+    "source": "Phoronix",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T13:05:21+00:00"
+  },
+  "https://www.construction-physics.com/p/reading-list-12052026": {
+    "title": "Reading List 12/05/2026",
+    "source": "Construction Physics",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T13:02:24+00:00"
+  },
+  "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": {
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T12:51:07+00:00"
+  },
+  "https://github.com/microtun/microtun-boot": {
+    "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T12:50:49+00:00"
+  },
+  "https://www.vulncheck.com/blog/openemr-under-siege": {
+    "title": "OpenEMR Electronic Health Record Platform Under Siege",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T12:37:21+00:00"
+  },
+  "https://github.com/jiaminres/drop-the-ffn": {
+    "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T12:25:26+00:00"
+  },
+  "https://realpython.com/quizzes/emacs-the-best-python-editor": {
+    "title": "Quiz: Emacs: The Best Python Editor?",
+    "source": "Real Python",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T12:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Llamafile-0.10.7": {
+    "title": "Mozilla Releases Updated Llamafile After Three Month Hiatus",
+    "source": "Phoronix",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T11:29:42+00:00"
+  },
+  "https://www.phoronix.com/news/FEX-2612-Released": {
+    "title": "FEX 2612 Brings More JIT Improvements For Running x86_64 Games/Apps On ARM64 Linux",
+    "source": "Phoronix",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T11:09:11+00:00"
+  },
+  "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray": {
+    "title": "KDE Plasma 6.9 Will Finally Let You Re-Arrange System Tray Icons",
+    "source": "Phoronix",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T11:00:29+00:00"
+  },
+  "https://tornikeo.com/your-attention-costs-100k": {
+    "title": "Your Attention Costs $100k",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T10:41:53+00:00"
+  },
+  "https://bair.berkeley.edu/blog/2026/12/05/fantasticml": {
+    "title": "Fantastic ML Discoveries and Where to Find Them",
+    "source": "BAIR Blog",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T09:00:00+00:00"
+  },
+  "https://calmatters.digitaldemocracy.org/bills/b-29278": {
+    "title": "California to require businesses to provide customers with human support",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T08:00:58+00:00"
+  },
+  "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems": {
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T06:44:19+00:00"
+  },
+  "https://blog.cr.yp.to/20220805-nsa.html": {
+    "title": "NSA, NIST, and post-quantum cryptography (2022)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T06:29:36+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/5/lawrence-lessig": {
+    "title": "Quoting Lawrence Lessig",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T06:14:18+00:00"
+  },
+  "https://microsoft.github.io/FreeHand": {
+    "title": "FreeHand",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T05:29:40+00:00"
+  },
+  "https://machinelearning.apple.com/research/core-contextual-representations": {
+    "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+    "source": "Apple ML Journal",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-05T00:00:00+00:00"
+  },
+  "https://realpython.com/python-scope-legb-rule": {
+    "title": "Python Scope and the LEGB Rule: Resolving Names in Your Code",
+    "source": "Real Python",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-04T14:00:00+00:00"
+  },
+  "https://realpython.com/openpyxl-excel-spreadsheets-python": {
+    "title": "A Guide to Excel Spreadsheets in Python With openpyxl",
+    "source": "Real Python",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-04T14:00:00+00:00"
+  },
+  "https://realpython.com/linked-lists-python": {
+    "title": "Linked Lists in Python: An Introduction",
+    "source": "Real Python",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-04T14:00:00+00:00"
+  },
+  "https://realpython.com/get-started-with-fastapi": {
+    "title": "Get Started With FastAPI",
+    "source": "Real Python",
+    "first_seen": "2026-12-05T17:33:55.179380+00:00",
+    "published": "2026-12-04T14:00:00+00:00"
   }
 }
