@@ -135896,5 +135896,221 @@
     "source": "OpenAI Blog",
     "first_seen": "2026-12-06T01:57:08.810112+00:00",
     "published": "2026-12-05T09:00:00+00:00"
+  },
+  "https://artie.com/careers": {
+    "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T17:04:06+00:00"
+  },
+  "https://thenewstack.io/compute-pointer-migration-rollback": {
+    "title": "The migration pattern that turns rollback into a config change, not a fire drill",
+    "source": "The New Stack",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T16:30:00+00:00"
+  },
+  "https://www.dogatekin.com/blog/zurich-cryptogram": {
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T16:20:37+00:00"
+  },
+  "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux": {
+    "title": "First Linux Patch Appears For Intel Wildcat Lake R",
+    "source": "Phoronix",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T16:15:16+00:00"
+  },
+  "https://hy.tencent.ai/research/hymath?langVersion=en": {
+    "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T16:04:41+00:00"
+  },
+  "https://thenewstack.io/coding-agents-try-again": {
+    "title": "Try again, please: Why coding agents should go back and check their work.",
+    "source": "The New Stack",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T16:00:00+00:00"
+  },
+  "https://thenewstack.io/camille-fournier-system-context": {
+    "title": "Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up",
+    "source": "The New Stack",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T15:30:00+00:00"
+  },
+  "https://lwn.net/Articles/1111654": {
+    "title": "Five more stable kernel updates",
+    "source": "LWN.net",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T15:09:49+00:00"
+  },
+  "https://twitter.com/ns123abc/status/2128911006709457268": {
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:46:23+00:00"
+  },
+  "https://blog.everstrike.io/mt-gox-repayment-timeline": {
+    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:28:54+00:00"
+  },
+  "https://rootbar.app": {
+    "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:23:59+00:00"
+  },
+  "https://realpython.com/python-youtube-channels": {
+    "title": "The Ultimate List of Python YouTube Channels",
+    "source": "Real Python",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:00:00+00:00"
+  },
+  "https://realpython.com/python-timer": {
+    "title": "Python Timer Functions: Three Ways to Monitor Your Code",
+    "source": "Real Python",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:00:00+00:00"
+  },
+  "https://realpython.com/python-thinking-recursively": {
+    "title": "Thinking Recursively in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:00:00+00:00"
+  },
+  "https://realpython.com/python-scipy-fft": {
+    "title": "Fourier Transforms With scipy.fft: Python Signal Processing",
+    "source": "Real Python",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:00:00+00:00"
+  },
+  "https://realpython.com/python-data-structures": {
+    "title": "Common Python Data Structures (Guide)",
+    "source": "Real Python",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:00:00+00:00"
+  },
+  "https://realpython.com/python-data-cleaning-numpy-pandas": {
+    "title": "Pythonic Data Cleaning With pandas and NumPy",
+    "source": "Real Python",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:00:00+00:00"
+  },
+  "https://realpython.com/interacting-with-python": {
+    "title": "Interacting With Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:00:00+00:00"
+  },
+  "https://realpython.com/ggplot-python": {
+    "title": "Using ggplot in Python: Visualizing Data With plotnine",
+    "source": "Real Python",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:00:00+00:00"
+  },
+  "https://realpython.com/factory-method-python": {
+    "title": "The Factory Method Pattern and Its Implementation in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T14:00:00+00:00"
+  },
+  "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+    "title": "LLM UI Smells and How to Avoid Them",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T13:36:11+00:00"
+  },
+  "https://lethain.com/security-strategy": {
+    "title": "Approaching security as risks accelerate.",
+    "source": "Will Larson",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T13:00:00+00:00"
+  },
+  "https://analogue.press/p/an-antikythera-field-trip": {
+    "title": "An Antikythera Field Trip",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T12:57:20+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Zlib-Update": {
+    "title": "Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s",
+    "source": "Phoronix",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T12:37:16+00:00"
+  },
+  "https://www.potluria.com/blog/local-models-are-good-enough-now": {
+    "title": "Local models are good enough now",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T12:32:50+00:00"
+  },
+  "https://realpython.com/quizzes/python-histograms": {
+    "title": "Quiz: Python Histogram Plotting: NumPy, Matplotlib, pandas & Seaborn",
+    "source": "Real Python",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T12:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host": {
+    "title": "Android NDK Finally Supporting ARM64 Linux Hosts",
+    "source": "Phoronix",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T11:44:41+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes": {
+    "title": "Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs",
+    "source": "Phoronix",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T11:28:10+00:00"
+  },
+  "https://www.phoronix.com/news/GNOME-Moose-1.0": {
+    "title": "GNOME-Focused Moose Local AI App Reaches v1.0",
+    "source": "Phoronix",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T11:05:53+00:00"
+  },
+  "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m": {
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T07:53:47+00:00"
+  },
+  "https://00f.net/2026/12/04/minisign2": {
+    "title": "Minisign 2 Is Here",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T06:49:14+00:00"
+  },
+  "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94": {
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T05:37:18+00:00"
+  },
+  "https://microsoft.ai/news/mai-transcribe-2-5": {
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T04:03:56+00:00"
+  },
+  "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond": {
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T02:14:12+00:00"
+  },
+  "https://viva.pressbooks.pub/openmusictheory": {
+    "title": "Open Music Theory",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-06T02:03:12+00:00"
+  },
+  "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism": {
+    "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-06T17:31:18.821019+00:00",
+    "published": "2026-12-05T21:46:45+00:00"
   }
 }
