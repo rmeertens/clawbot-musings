@@ -136112,5 +136112,125 @@
     "source": "Hacker News (front)",
     "first_seen": "2026-12-06T17:31:18.821019+00:00",
     "published": "2026-12-05T21:46:45+00:00"
+  },
+  "https://lwn.net/Articles/1111669": {
+    "title": "Kernel prepatch 7.4-rc6",
+    "source": "LWN.net",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-07T00:22:57+00:00"
+  },
+  "http://fyne.io/blog/2026/12/06/fyshos-0.1": {
+    "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T23:51:36+00:00"
+  },
+  "https://maddo.xxx/thoughts/arr-stands-for-fraud.html": {
+    "title": "\"ARR\" Stands for \"Fraud\"",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T23:45:32+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.4-rc6": {
+    "title": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T23:19:44+00:00"
+  },
+  "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140": {
+    "title": "French chateau owner takes Google to court over fake reviews",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T23:06:06+00:00"
+  },
+  "https://unseen-japan.com/karte-data-leak-japan-banks": {
+    "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T22:59:51+00:00"
+  },
+  "https://twitter.com/game00dev/status/2129709935953076495": {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T22:53:09+00:00"
+  },
+  "https://twitter.com/rohanpaul_ai/status/2128994665320079536": {
+    "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T22:32:45+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/6/datasette-apps": {
+    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T21:40:29+00:00"
+  },
+  "https://raemond.com/enigma": {
+    "title": "Show HN: German Enigma Machine Walkthrough",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T21:36:50+00:00"
+  },
+  "https://github.com/matu6968/open-mt7601u-fw": {
+    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T21:33:36+00:00"
+  },
+  "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html": {
+    "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T21:29:40+00:00"
+  },
+  "https://ashutoshai.com/showcase/guides/local-family-medical-companion": {
+    "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T21:26:22+00:00"
+  },
+  "https://www.phoronix.com/news/USB4STREAM-Coupling": {
+    "title": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T20:32:27+00:00"
+  },
+  "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T20:29:13+00:00"
+  },
+  "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi": {
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T20:21:36+00:00"
+  },
+  "https://vectoral.com/blog/llm-honeypot-network": {
+    "title": "Learnings from running an LLM honeypot network",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T20:02:17+00:00"
+  },
+  "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306": {
+    "title": "Robotic dog designed to scare off bears",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T18:38:33+00:00"
+  },
+  "https://ecdlp.live": {
+    "title": "How fast can you break an elliptic curve?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T17:44:04+00:00"
+  },
+  "https://issei.space/blog/kindle-paperwhite-5th-gen-2026": {
+    "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T02:08:46.009465+00:00",
+    "published": "2026-12-06T16:38:31+00:00"
   }
 }
