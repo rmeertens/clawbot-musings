@@ -136232,5 +136232,599 @@
     "source": "Hacker News (front)",
     "first_seen": "2026-12-07T02:08:46.009465+00:00",
     "published": "2026-12-06T16:38:31+00:00"
+  },
+  "https://www.phoronix.com/news/Dozens-Critical-Linux-Patches": {
+    "title": "Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T22:00:10+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/7/transcribe-2": {
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T21:46:56+00:00"
+  },
+  "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug": {
+    "title": "Why git blame is not enough to trace a production bug",
+    "source": "Stack Overflow Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T21:39:08+00:00"
+  },
+  "https://www.phoronix.com/news/LLVM-Begins-Landing-Intel-PISA": {
+    "title": "LLVM Begins Merging Intel's GPU Portable ISA - PISA Is Their Answer To NVIDIA's PTX",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T21:35:04+00:00"
+  },
+  "https://thenewstack.io/cognition-devin-red-teaming": {
+    "title": "Devin is no longer just a coding agent — now it hacks software, too",
+    "source": "The New Stack",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T21:27:59+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": {
+    "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T21:20:42+00:00"
+  },
+  "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets": {
+    "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T21:20:41+00:00"
+  },
+  "https://www.phoronix.com/news/Kwi-0.2-Released": {
+    "title": "Kwi 0.2 Released As KDE's New & Very Promising Terminal Emulator",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T21:09:21+00:00"
+  },
+  "https://www.openwall.com/lists/oss-security/2026/12/07/3": {
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T21:06:26+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption": {
+    "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T20:04:04+00:00"
+  },
+  "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4": {
+    "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+    "source": "Pinterest Engineering",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T20:01:01+00:00"
+  },
+  "https://thenewstack.io/ai-search-production-costs": {
+    "title": "Your AI search pilot worked. Elastic asks what it will cost to keep it running.",
+    "source": "The New Stack",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T19:54:17+00:00"
+  },
+  "https://cohere.com/blog/transcribe-2": {
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T19:49:54+00:00"
+  },
+  "https://www.githubstatus.com/incidents/53t083fsgv4t": {
+    "title": "Disruption with GitHub Actions",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T19:30:37+00:00"
+  },
+  "https://tailscale.com/blog/windows-gui-features-1106": {
+    "title": "Tailscale 1.106: A window into windows on Windows",
+    "source": "Tailscale Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T19:30:00+00:00"
+  },
+  "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization": {
+    "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T19:00:00+00:00"
+  },
+  "https://thenewstack.io/amodei-frontier-ai-legislation": {
+    "title": "Anthropic’s CEO admits he never read leaked AI bill — and backs AI speed limits",
+    "source": "The New Stack",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T18:59:44+00:00"
+  },
+  "https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets": {
+    "title": "BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T18:52:00+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50798828": {
+    "title": "Thank You HN: Six Years of Mathematics",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T18:46:09+00:00"
+  },
+  "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack": {
+    "title": "Add semantic search to Jellyfin with the .NET AI stack",
+    "source": "MS .NET Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T18:05:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027": {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "source": "Google AI Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T18:00:00+00:00"
+  },
+  "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done": {
+    "title": "AI won't replace project managers, but it is reshaping how work gets done",
+    "source": "Stack Overflow Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:57:41+00:00"
+  },
+  "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right": {
+    "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
+    "source": "Stack Overflow Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:47:39+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50797973": {
+    "title": "Ask HN: Is Learning a Waste of Time?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:37:36+00:00"
+  },
+  "https://lwn.net/Articles/1107815": {
+    "title": "[$] A native API for Linux configuration: varlink + systemd",
+    "source": "LWN.net",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:36:05+00:00"
+  },
+  "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed": {
+    "title": "How to use Docker Sandboxes with Zed and Claude Code",
+    "source": "Docker Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:09:52+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache": {
+    "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:08:31+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws": {
+    "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:08:17+00:00"
+  },
+  "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation": {
+    "title": "Meta Is Contributing Velox to the Linux Foundation",
+    "source": "Meta Engineering",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:06:43+00:00"
+  },
+  "https://www.runconverge.com/careers/product-engineer": {
+    "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:01:25+00:00"
+  },
+  "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4": {
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "source": "Netflix Tech Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:01:02+00:00"
+  },
+  "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta": {
+    "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "source": "Meta Engineering",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:00:57+00:00"
+  },
+  "https://fig.blue/posts/they-are-vibecoding-in-the-field": {
+    "title": "They are vibecoding in the field",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:00:54+00:00"
+  },
+  "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents": {
+    "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T17:00:00+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale": {
+    "title": "How IBM automated IAM access key governance at enterprise scale",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:59:46+00:00"
+  },
+  "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "source": "GitHub Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:54:29+00:00"
+  },
+  "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives": {
+    "title": "GitHub needs collective moderation primitives",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:54:26+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": {
+    "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:54:18+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-1": {
+    "title": "Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 1",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:51:17+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/resolve-collation-conflicts-consolidate-sql-server-on-amazon-rds-part-2": {
+    "title": "Resolve collation conflicts: Consolidate SQL Server on Amazon RDS, Part 2",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:51:16+00:00"
+  },
+  "https://aws.amazon.com/blogs/big-data/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills": {
+    "title": "Reduce Amazon EMR and Amazon MWAA debugging time with custom agent skills",
+    "source": "AWS Big Data Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:46:38+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage": {
+    "title": "How Commonwealth Bank of Australia built agentic data lineage",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:45:13+00:00"
+  },
+  "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie": {
+    "title": "How Verana Health accelerated clinical research and patient treatments with Databricks Genie",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:45:00+00:00"
+  },
+  "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap": {
+    "title": "Small acts of kindness matter more than you think (2023)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:44:34+00:00"
+  },
+  "https://aws.amazon.com/blogs/compute/verifying-mobile-app-integrity-at-the-api-layer-using-aws-serverless": {
+    "title": "Verifying mobile app integrity at the API layer using AWS serverless",
+    "source": "AWS Compute Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:43:15+00:00"
+  },
+  "https://aws.amazon.com/blogs/big-data/build-cross-region-disaster-recovery-for-private-amazon-mq-for-rabbitmq": {
+    "title": "Build cross-Region disaster recovery for private Amazon MQ for RabbitMQ",
+    "source": "AWS Big Data Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:38:09+00:00"
+  },
+  "https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive": {
+    "title": "Compare data sharing consumer configurations with Amazon Redshift Test Drive",
+    "source": "AWS Big Data Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:37:24+00:00"
+  },
+  "https://aws.amazon.com/blogs/big-data/amazons-central-data-team-lowers-redshift-costs-improves-slas-with-rg": {
+    "title": "Amazon’s central data team lowers Redshift costs, improves SLAs with RG",
+    "source": "AWS Big Data Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:36:41+00:00"
+  },
+  "https://www.obdev.at/products/littlesnitch/index.html": {
+    "title": "Little Snitch 7 is available",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:35:15+00:00"
+  },
+  "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how": {
+    "title": "What Is Machine Unlearning And How It Works",
+    "source": "ByteByteGo",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:31:03+00:00"
+  },
+  "https://aws.amazon.com/blogs/compute/keeping-aws-outposts-and-your-stateful-firewall-on-the-same-page": {
+    "title": "Keeping AWS Outposts and your stateful firewall on the same page",
+    "source": "AWS Compute Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:27:58+00:00"
+  },
+  "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix": {
+    "title": "Linus Torvalds Uncovers One-Line Ath10k Linux Driver Fix After Years Of Unreliable WiFi",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:27:25+00:00"
+  },
+  "https://arxiv.org/abs/2612.07426": {
+    "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:26:54+00:00"
+  },
+  "https://aws.amazon.com/blogs/compute/stateful-node-recovery-using-amazon-ec2-eni-force-detach": {
+    "title": "Stateful node recovery using Amazon EC2 ENI force detach",
+    "source": "AWS Compute Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:26:01+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai": {
+    "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:25:10+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation": {
+    "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:24:34+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick": {
+    "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:24:27+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql": {
+    "title": "Access control with Trusted Language Extensions for PostgreSQL",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:22:25+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore": {
+    "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:22:10+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies": {
+    "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:20:50+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock": {
+    "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:20:15+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai": {
+    "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:19:03+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/how-amazon-documentdb-8-x-delivers-superior-price-performance": {
+    "title": "How Amazon DocumentDB 8.x delivers superior price-performance",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:18:33+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore": {
+    "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:16:39+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices": {
+    "title": "Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:15:50+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1": {
+    "title": "Understanding parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL: Part 1",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:15:33+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning": {
+    "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:15:32+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents": {
+    "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:13:29+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development": {
+    "title": "Foundation first: an agentic approach to foundation model development",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:12:16+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service": {
+    "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:11:10+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock": {
+    "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:10:22+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock": {
+    "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:07:56+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore": {
+    "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:04:49+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore": {
+    "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:03:32+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore": {
+    "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T16:01:53+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4": {
+    "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T15:58:41+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai": {
+    "title": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T15:55:42+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50796504": {
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T15:39:06+00:00"
+  },
+  "https://takeitapart.app": {
+    "title": "Bento: Take Software Apart",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T15:30:00+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda": {
+    "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T14:43:57+00:00"
+  },
+  "https://www.phoronix.com/review/amd-aocc-6-halo": {
+    "title": "AMD AOCC 6.0 Compiler Performance On Ryzen AI Max vs. GCC & Clang",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T14:40:53+00:00"
+  },
+  "https://www.materia-ui.com": {
+    "title": "Materia-UI: A Final Fantasy VII UI component library",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T14:32:15+00:00"
+  },
+  "https://lwn.net/Articles/1112004": {
+    "title": "Security updates for Monday",
+    "source": "LWN.net",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T14:27:24+00:00"
+  },
+  "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data": {
+    "title": "LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T14:26:29+00:00"
+  },
+  "https://www.phoronix.com/news/LLVM-Model-Arrow-Panther-Lake": {
+    "title": "LLVM Changes Arrow Lake & Panther Lake To Using Lunar Lake Scheduling Model",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T14:00:44+00:00"
+  },
+  "https://realpython.com/python-news-december-2026": {
+    "title": "Python Gets a ?? Operator and Other Python News for December 2026",
+    "source": "Real Python",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T14:00:00+00:00"
+  },
+  "https://realpython.com/ai-benchmark-qwen4-35b-a3b": {
+    "title": "Qwen4 35B A3B Draws a Python Reading a Book",
+    "source": "Real Python",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T14:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64": {
+    "title": "Faster MD RAID6 Is On The Way For Linux x86_64 Systems",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T13:20:00+00:00"
+  },
+  "https://www.int08h.com/post/p-256-obituary": {
+    "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T13:02:00+00:00"
+  },
+  "https://www.phoronix.com/news/QEMU-AI-Changes": {
+    "title": "QEMU Now Allowing AI Contributions, Restricting Scope Of Security Disclosures",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T12:56:49+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness": {
+    "title": "Choosing a vendor-neutral AI coding harness",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T12:30:00+00:00"
+  },
+  "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2": {
+    "title": "Tesla and SpaceX end talks over merger",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T12:12:10+00:00"
+  },
+  "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html": {
+    "title": "Privacy Violations in LLMs",
+    "source": "Schneier on Security",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T12:03:20+00:00"
+  },
+  "https://realpython.com/quizzes/python-type-checking": {
+    "title": "Quiz: Python Type Checking",
+    "source": "Real Python",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/meta-muse-python": {
+    "title": "Quiz: Get Started With Meta Muse in Python: Spark and Glimmer",
+    "source": "Real Python",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T12:00:00+00:00"
+  },
+  "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017": {
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T11:35:17+00:00"
+  },
+  "https://www.phoronix.com/news/CachyOS-More-PGO-EOY2026": {
+    "title": "CachyOS Finding Great Success With Profile Guided Optimizations (PGO)",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T11:31:14+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-AMD-Guest-ESMT": {
+    "title": "Linux 7.5 Ready With The Guest Support For AMD's Enhanced SMT Protection",
+    "source": "Phoronix",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T11:23:23+00:00"
+  },
+  "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization": {
+    "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+    "source": "Stratechery",
+    "first_seen": "2026-12-07T22:12:42.137266+00:00",
+    "published": "2026-12-07T11:00:00+00:00"
   }
 }
