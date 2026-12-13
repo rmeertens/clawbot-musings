@@ -139232,5 +139232,269 @@
     "source": "Golang Weekly",
     "first_seen": "2026-12-12T01:57:52.553702+00:00",
     "published": "2026-12-11T00:00:00+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": {
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T23:54:53+00:00"
+  },
+  "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date": {
+    "title": "Why JRR Tolkien never goes out of date",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T23:24:58+00:00"
+  },
+  "https://math.mit.edu/~drew/erh": {
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T22:48:46+00:00"
+  },
+  "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf": {
+    "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T22:26:36+00:00"
+  },
+  "https://github.com/jthwho/bmds": {
+    "title": "BMDS – Bare Metal Do Stuff",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T22:17:45+00:00"
+  },
+  "https://science.caseyhandmer.com/alzheimers": {
+    "title": "I found re-used images in Alzheimer's papers",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T21:44:48+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50869932": {
+    "title": "Ask HN: How unsafe are old devices?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T21:36:41+00:00"
+  },
+  "https://www.tunbury.org/2026/12/02/zinc-fpga": {
+    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T21:13:04+00:00"
+  },
+  "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98": {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T21:00:02+00:00"
+  },
+  "https://colossus.com/article/thomas-peterffy-market-maker": {
+    "title": "The Making of a Market Maker (2025)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T20:57:52+00:00"
+  },
+  "https://github.com/Pauli1Go/a12z-linux": {
+    "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T20:33:39+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix": {
+    "title": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
+    "source": "Phoronix",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T20:25:33+00:00"
+  },
+  "https://pet-the-cat.pages.dev": {
+    "title": "Cat Petting Simulator",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T20:19:27+00:00"
+  },
+  "https://github.com/tuct/alpstuga-esphome": {
+    "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T18:35:46+00:00"
+  },
+  "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf": {
+    "title": "The abc conjecture [pdf]",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T18:11:14+00:00"
+  },
+  "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time": {
+    "title": "QEMU is wasting your time",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T17:52:08+00:00"
+  },
+  "https://www.openwall.com/lists/oss-security/2026/12/12/5": {
+    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T17:42:47+00:00"
+  },
+  "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2": {
+    "title": "Critical security update in Home Assistant 2026.12.2",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T17:04:55+00:00"
+  },
+  "https://github.com/McFredward/TableTop-Beamer": {
+    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T17:02:50+00:00"
+  },
+  "https://thenewstack.io/ai-straining-cloud-infrastructure": {
+    "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
+    "source": "The New Stack",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T17:00:00+00:00"
+  },
+  "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every": {
+    "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
+    "source": "ByteByteGo",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T16:30:42+00:00"
+  },
+  "https://thenewstack.io/rag-failures-database-problems": {
+    "title": "You deleted the document. Why is your RAG assistant still quoting it?",
+    "source": "The New Stack",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T16:20:00+00:00"
+  },
+  "https://www.phoronix.com/news/Bcachefs-100p-Rust": {
+    "title": "Bcachefs Now \"100% Rust\" With Conversion Complete From C",
+    "source": "Phoronix",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T15:34:56+00:00"
+  },
+  "https://thenewstack.io/astra-ignores-stop-warnings": {
+    "title": "OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests",
+    "source": "The New Stack",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T15:30:00+00:00"
+  },
+  "https://wherewelive.bogachev.fr": {
+    "title": "Where we live, and where we don't",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T15:10:30+00:00"
+  },
+  "https://github.com/dadanobel/ptolemy": {
+    "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:46:13+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50865757": {
+    "title": "Ask HN: What are your favorite niche books?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:19:14+00:00"
+  },
+  "https://realpython.com/python-time-module": {
+    "title": "A Beginner's Guide to the Python time Module",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:00:00+00:00"
+  },
+  "https://realpython.com/python-mysql": {
+    "title": "Python and MySQL Database: A Practical Introduction",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:00:00+00:00"
+  },
+  "https://realpython.com/python-menus-toolbars": {
+    "title": "Python and PyQt: Creating Menus, Toolbars, and Status Bars",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:00:00+00:00"
+  },
+  "https://realpython.com/python-encodings-guide": {
+    "title": "Unicode & Character Encodings in Python: A Painless Guide",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:00:00+00:00"
+  },
+  "https://realpython.com/pycon-guide": {
+    "title": "How to Get the Most Out of PyCon US",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:00:00+00:00"
+  },
+  "https://realpython.com/pointers-in-python": {
+    "title": "Pointers in Python: What's the Point?",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:00:00+00:00"
+  },
+  "https://realpython.com/playing-and-recording-sound-python": {
+    "title": "Playing and Recording Sound in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:00:00+00:00"
+  },
+  "https://realpython.com/np-linspace-numpy": {
+    "title": "np.linspace(): Create Evenly or Non-Evenly Spaced Arrays",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:00:00+00:00"
+  },
+  "https://realpython.com/matlab-vs-python": {
+    "title": "MATLAB vs Python: Why and How to Make the Switch",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:00:00+00:00"
+  },
+  "https://realpython.com/build-recommendation-engine-collaborative-filtering": {
+    "title": "Build a Recommendation Engine With Collaborative Filtering",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T14:00:00+00:00"
+  },
+  "https://www.construction-physics.com/p/reading-list-121226": {
+    "title": "Reading List 12/12/26",
+    "source": "Construction Physics",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T13:02:22+00:00"
+  },
+  "https://lethain.com/everything-that-hasnt-changed": {
+    "title": "Everything that hasn't changed",
+    "source": "Will Larson",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T13:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/aws-chalice-serverless-python": {
+    "title": "Quiz: Building Serverless Python Apps Using AWS Chalice",
+    "source": "Real Python",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T12:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/MidnightBSD-4.1": {
+    "title": "MidnightBSD 4.1 Released With Built-In Age Verification, Package Age Restrictions",
+    "source": "Phoronix",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T11:38:22+00:00"
+  },
+  "https://www.phoronix.com/news/Plasma-6.9-Auto-Screen-Bright": {
+    "title": "KDE Plasma 6.9 Enabling Automatic Screen Brightness By Default, New Optimizations",
+    "source": "Phoronix",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T11:07:26+00:00"
+  },
+  "https://www.phoronix.com/news/Windows-WSL-3.1-Released": {
+    "title": "Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements",
+    "source": "Phoronix",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T10:52:46+00:00"
+  },
+  "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview": {
+    "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+    "source": "Phoronix",
+    "first_seen": "2026-12-13T00:41:03.546354+00:00",
+    "published": "2026-12-12T10:40:17+00:00"
   }
 }
