@@ -139496,5 +139496,281 @@
     "source": "Phoronix",
     "first_seen": "2026-12-13T00:41:03.546354+00:00",
     "published": "2026-12-12T10:40:17+00:00"
+  },
+  "https://lwn.net/Articles/1113256": {
+    "title": "Kernel prepatch 7.4-rc7",
+    "source": "LWN.net",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T23:42:38+00:00"
+  },
+  "https://vurt.org/articles/leaving-canonical": {
+    "title": "Why I Am Leaving Canonical",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T23:31:19+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.4-rc7-Released": {
+    "title": "Linux 7.4-rc7 Released - Torvalds: \"Just Ignore That LLM Noise For The Season\"",
+    "source": "Phoronix",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T22:45:12+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": {
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T22:16:51+00:00"
+  },
+  "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md": {
+    "title": "Native macOS on OnePlus Pad 2 Pro",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T21:00:41+00:00"
+  },
+  "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519": {
+    "title": "OpenDNS Service Unavailable to Users in Belgium",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T21:00:34+00:00"
+  },
+  "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036": {
+    "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T21:00:31+00:00"
+  },
+  "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026": {
+    "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T20:14:45+00:00"
+  },
+  "https://www.phoronix.com/news/Gravity-Linux-Apple-M4": {
+    "title": "Gravity Linux Ready With Its Apple M4 Mac Support & MacBook Neo",
+    "source": "Phoronix",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T20:12:02+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50880426": {
+    "title": "Ask HN: What are you working on? (December 2026)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T19:58:37+00:00"
+  },
+  "https://azure.status.microsoft/en-us/status": {
+    "title": "Global Azure Outage",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T19:57:19+00:00"
+  },
+  "https://www.phoronix.com/news/Debian-14-Artwork-Voting": {
+    "title": "Debian 14 \"Forky\" Artwork Voting Underway",
+    "source": "Phoronix",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T19:56:31+00:00"
+  },
+  "https://gravitylinux.org/blog/m4-release": {
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T19:39:58+00:00"
+  },
+  "https://www.sid.ai/research/llm-output-vs-human-text": {
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T19:06:06+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network": {
+    "title": "Google Fi adds Verizon as a second 5G network",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T18:56:23+00:00"
+  },
+  "https://www.columbia.edu/~col8/lobsterarticle.pdf": {
+    "title": "Consider the Lobster (2004) [pdf]",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T18:50:14+00:00"
+  },
+  "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an": {
+    "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
+    "source": "ByteByteGo",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T17:11:33+00:00"
+  },
+  "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody": {
+    "title": "A Language for Nobody",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T16:38:05+00:00"
+  },
+  "https://jyn.dev/rust-needs-to-decentralize": {
+    "title": "Rust Needs to Decentralize",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T15:46:35+00:00"
+  },
+  "https://thenewstack.io/natural-language-browser-testing": {
+    "title": "I’m running browser tests from my terminal in natural language",
+    "source": "The New Stack",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T15:30:00+00:00"
+  },
+  "https://thenewstack.io/zero-shot-forecast-chronos-influxdb": {
+    "title": "Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3",
+    "source": "The New Stack",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:30:00+00:00"
+  },
+  "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server": {
+    "title": "First steps on a new server",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:28:14+00:00"
+  },
+  "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md": {
+    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:26:20+00:00"
+  },
+  "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot": {
+    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:14:38+00:00"
+  },
+  "https://www.phoronix.com/news/Experimental-ReFS-Write-Linux": {
+    "title": "Experimental ReFS Linux Driver Adds Initial Write Support",
+    "source": "Phoronix",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:41+00:00"
+  },
+  "https://realpython.com/python-scipy-linalg": {
+    "title": "Working With Linear Systems in Python With scipy.linalg",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:00+00:00"
+  },
+  "https://realpython.com/python-pass": {
+    "title": "The pass Statement: How to Do Nothing in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:00+00:00"
+  },
+  "https://realpython.com/python-pandas-tricks": {
+    "title": "Python pandas: Tricks & Features You May Not Know",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:00+00:00"
+  },
+  "https://realpython.com/python-or-operator": {
+    "title": "Using the \"or\" Boolean Operator in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:00+00:00"
+  },
+  "https://realpython.com/python-introduction": {
+    "title": "Introduction to Python 3",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:00+00:00"
+  },
+  "https://realpython.com/python-first-steps": {
+    "title": "How to Use Python: Your First Steps",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:00+00:00"
+  },
+  "https://realpython.com/pandas-sort-python": {
+    "title": "pandas Sort: Your Guide to Sorting Data in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:00+00:00"
+  },
+  "https://realpython.com/how-to-use-numpy-arange": {
+    "title": "NumPy arange(): How to Use np.arange()",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:00+00:00"
+  },
+  "https://realpython.com/fast-flexible-pandas": {
+    "title": "Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:00+00:00"
+  },
+  "https://realpython.com/build-a-python-url-shortener-with-fastapi": {
+    "title": "Build a URL Shortener With FastAPI and Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T14:00:00+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50876124": {
+    "title": "Ask HN: Best podcasts of 2026?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T13:22:22+00:00"
+  },
+  "https://realpython.com/quizzes/flask-connexion-rest-api": {
+    "title": "Quiz: Python REST APIs With Flask, Connexion, and SQLAlchemy",
+    "source": "Real Python",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T12:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0": {
+    "title": "RADV Driver Lands Another Minor Ray-Tracing Optimization For Mesa 27.0",
+    "source": "Phoronix",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T11:39:30+00:00"
+  },
+  "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat": {
+    "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T11:30:43+00:00"
+  },
+  "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16": {
+    "title": "AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration",
+    "source": "Phoronix",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T11:29:21+00:00"
+  },
+  "https://www.phoronix.com/news/xf86-input-2026-updates": {
+    "title": "xf86-input X.Org Drivers See First New Releases In Years",
+    "source": "Phoronix",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T11:11:02+00:00"
+  },
+  "https://www.adriankrebs.ch/blog/white-christmas": {
+    "title": "Disappearing White Christmas",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T10:33:27+00:00"
+  },
+  "https://www.databricks.com/blog/placerai-goes-real-time-databricks": {
+    "title": "Placer.ai goes real-time with Databricks",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T05:19:24+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50872798": {
+    "title": "Ask HN: What are you optimistic about?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T04:16:47+00:00"
+  },
+  "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B": {
+    "title": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
+    "source": "Phoronix",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-13T02:02:22+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": {
+    "title": "datasette-auth-atproto 0.1",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-14T00:15:12.998541+00:00",
+    "published": "2026-12-12T23:35:39+00:00"
   }
 }
