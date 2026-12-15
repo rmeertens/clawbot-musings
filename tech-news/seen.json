@@ -139772,5 +139772,599 @@
     "source": "Simon Willison",
     "first_seen": "2026-12-14T00:15:12.998541+00:00",
     "published": "2026-12-12T23:35:39+00:00"
+  },
+  "https://blog.cloudflare.com/programmable-flow-protection-ga": {
+    "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-15T04:34:04+00:00"
+  },
+  "https://taggart-tech.com/edge": {
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-15T01:44:10+00:00"
+  },
+  "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026": {
+    "title": "Haiku Activity and Contract Report, November 2026",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-15T01:41:33+00:00"
+  },
+  "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End": {
+    "title": "The Apparent End Of The Road For Oracle VirtualBox",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-15T01:37:39+00:00"
+  },
+  "https://nu-mcp.nubank.com.br?lang=en": {
+    "title": "Brazil's Nubank will provide an MCP server for AI agents",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-15T01:24:02+00:00"
+  },
+  "https://www.phoronix.com/news/FreeBSD-15.2-RELEASE": {
+    "title": "FreeBSD 15.2 Released With Post-Quantum Cryptography Support, Driver Improvements",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-15T01:12:56+00:00"
+  },
+  "https://math.mit.edu/~drew/alpoge-anon-claude/index.html": {
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-15T00:05:28+00:00"
+  },
+  "https://www.thoughtworks.com/insights/blog/generative-ai/what-agents-do-when-you-arent-looking": {
+    "title": "What agents do when you're not looking",
+    "source": "ThoughtWorks",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-15T00:00:00+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/14/refactoring-tables": {
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T23:52:55+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/14/sarah-drasner": {
+    "title": "Quoting Sarah Drasner",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T23:01:10+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/14/sqlite-utils": {
+    "title": "sqlite-utils 4.4",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T22:41:58+00:00"
+  },
+  "https://deepcybo-physai.github.io/360-JEPA": {
+    "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T22:02:43+00:00"
+  },
+  "https://thenewstack.io/opencode-persistent-javascript-repl": {
+    "title": "OpenCode wants to stop AI coding agents from rewriting the same code over and over",
+    "source": "The New Stack",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T22:01:27+00:00"
+  },
+  "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite": {
+    "title": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T21:56:02+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next": {
+    "title": "What carries over from NGINX to Gateway API, and what comes next",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T21:54:37+00:00"
+  },
+  "https://huggingface.co/blog/ibm-research/programmatic-inference": {
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "source": "Hugging Face Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T21:49:44+00:00"
+  },
+  "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl": {
+    "title": "How to implement data retention policies with Auto-TTL",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T21:45:00+00:00"
+  },
+  "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor": {
+    "title": "Unauthorized access to the information system of France's Ministry of Finance",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T21:12:33+00:00"
+  },
+  "https://github.com/ds-kimi/keytremor": {
+    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T20:43:21+00:00"
+  },
+  "https://thenewstack.io/muse-ember-claude-haiku": {
+    "title": "Muse Ember 1.1 vs. Claude Haiku 5.5: More accurate at a fifth of the cost",
+    "source": "The New Stack",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T20:14:14+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp": {
+    "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T20:05:50+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale": {
+    "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T20:02:11+00:00"
+  },
+  "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027": {
+    "title": "The guide to real-time data processing tools in 2027",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T20:00:56+00:00"
+  },
+  "https://openai.com/index/norad-tracks-santa-2026": {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T20:00:00+00:00"
+  },
+  "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert": {
+    "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T19:56:20+00:00"
+  },
+  "https://rfd.shared.oxide.computer/rfd/0801": {
+    "title": "Technical Review at Oxide",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T19:25:33+00:00"
+  },
+  "https://mrlokans.work/posts/towards-a-more-secure-local-environment": {
+    "title": "I got hacked and now treat local security with more care",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T19:14:50+00:00"
+  },
+  "https://openai.com/index/meet-skydive": {
+    "title": "Skydive",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T19:02:44+00:00"
+  },
+  "https://peachsim.com/why": {
+    "title": "Simulating iOS and Android",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T18:45:56+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands": {
+    "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T18:44:07+00:00"
+  },
+  "https://arm.jonpalmisc.com?date=20261214": {
+    "title": "Permission received from Arm to keep running this site",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T18:28:49+00:00"
+  },
+  "https://twitter.com/paulg/status/2132515722815316160": {
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T18:25:33+00:00"
+  },
+  "https://ethanmarcotte.com/wrote/no-home": {
+    "title": "No home",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T18:15:13+00:00"
+  },
+  "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70": {
+    "title": "I cut GTA Online loading times by 70% (2021)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T18:00:33+00:00"
+  },
+  "https://webkit.org/blog/18661/webkit-features-for-safari-27-3": {
+    "title": "WebKit Features for Safari 27.3",
+    "source": "WebKit Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T18:00:29+00:00"
+  },
+  "https://openai.com/index/is-insurance-the-answer": {
+    "title": "Is insurance the answer?",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T18:00:00+00:00"
+  },
+  "https://thenewstack.io/deepseek-flash-parallel-calls": {
+    "title": "DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
+    "source": "The New Stack",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:51:19+00:00"
+  },
+  "https://www.lighthousereports.com/investigation/hidden-exploits": {
+    "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:30:31+00:00"
+  },
+  "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks": {
+    "title": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:30:00+00:00"
+  },
+  "https://github.com/gradiated/grad": {
+    "title": "Show HN: Grad – open-source post-training stack for developers",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:25:06+00:00"
+  },
+  "https://blog.cloudflare.com/terms-and-privacy-policy-update": {
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "source": "Cloudflare Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:16:25+00:00"
+  },
+  "https://gemini.google/overview/agent": {
+    "title": "Gemini Agent",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:12:31+00:00"
+  },
+  "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html": {
+    "title": "Upcoming Speaking Engagements",
+    "source": "Schneier on Security",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:09:37+00:00"
+  },
+  "https://lwn.net/Articles/1112708": {
+    "title": "[$] openSUSE governance referendum 2026",
+    "source": "LWN.net",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:02:34+00:00"
+  },
+  "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery": {
+    "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+    "source": "Meta Engineering",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:00:41+00:00"
+  },
+  "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin": {
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "source": "NVIDIA Developer Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:00:00+00:00"
+  },
+  "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt": {
+    "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+    "source": "NVIDIA Developer Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/products/networking/gke-granular-nat": {
+    "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits": {
+    "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:00:00+00:00"
+  },
+  "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure": {
+    "title": "The path from AI spend to AI value runs through your infrastructure",
+    "source": "Azure Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T17:00:00+00:00"
+  },
+  "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale": {
+    "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+    "source": "Meta Engineering",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T16:59:59+00:00"
+  },
+  "https://www.phoronix.com/news/Raspberry-Pi-4-Jumbo-Frames": {
+    "title": "Raspberry Pi 4 Networking To Support Jumbo Frames In Linux 7.5 For Better Performance",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T16:57:59+00:00"
+  },
+  "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack": {
+    "title": "How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems",
+    "source": "ByteByteGo",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T16:30:43+00:00"
+  },
+  "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent": {
+    "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+    "source": "AWS Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T16:30:02+00:00"
+  },
+  "https://aws.amazon.com/blogs/containers/reducing-windows-container-launch-times-on-amazon-eks-and-amazon-ecs": {
+    "title": "Reducing Windows container launch times on Amazon EKS and Amazon ECS",
+    "source": "AWS Containers Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T16:29:50+00:00"
+  },
+  "https://lwn.net/Articles/1113853": {
+    "title": "Five stable kernels for Monday",
+    "source": "LWN.net",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T16:24:30+00:00"
+  },
+  "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni": {
+    "title": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
+    "source": "Stack Overflow Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T16:04:08+00:00"
+  },
+  "https://thenewstack.io/microsoft-freehand-agent-harness": {
+    "title": "“Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
+    "source": "The New Stack",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T16:02:30+00:00"
+  },
+  "https://eng.lyft.com/meet-the-builder-introducing-the-applied-scientist-role-at-lyft-data-science-75ff9f136024?source=rss----25cd379abb8---4": {
+    "title": "Meet the Builder: Introducing the Applied Scientist Role at Lyft Data Science",
+    "source": "Lyft Engineering",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T15:43:16+00:00"
+  },
+  "https://thenewstack.io/webflow-multi-agent-system": {
+    "title": "How Webflow built a multi-agent system in Source",
+    "source": "The New Stack",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T15:00:00+00:00"
+  },
+  "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy": {
+    "title": "The AI that logged in as me",
+    "source": "Tailscale Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T15:00:00+00:00"
+  },
+  "https://lwn.net/Articles/1113837": {
+    "title": "An overview of Fedora Release Engineering",
+    "source": "LWN.net",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:28:05+00:00"
+  },
+  "https://lwn.net/Articles/1113836": {
+    "title": "Security updates for Monday",
+    "source": "LWN.net",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:07:36+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-NANA-waitid-batch": {
+    "title": "NANA Proposed For Linux In Up to 128x Fewer System Calls With waitid_batch()",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:05:12+00:00"
+  },
+  "https://realpython.com/python-traceback": {
+    "title": "Understanding the Python Traceback",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://realpython.com/python-pyqt-layout": {
+    "title": "PyQt Layouts: Create Professional-Looking GUI Applications",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://realpython.com/python-pyqt-database": {
+    "title": "Handling SQL Databases With PyQt: The Basics",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://realpython.com/python-kwargs-and-args": {
+    "title": "Python args and kwargs: Demystified",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://realpython.com/pyspark-intro": {
+    "title": "First Steps With PySpark and Big Data Processing",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://realpython.com/pycharm-guide": {
+    "title": "PyCharm for Productive Python Development (Guide)",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://realpython.com/nltk-nlp-python": {
+    "title": "Natural Language Processing With Python's NLTK Package",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://realpython.com/how-to-implement-python-stack": {
+    "title": "How to Implement a Python Stack",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://realpython.com/build-llm-rag-chatbot-with-langchain": {
+    "title": "Build an LLM RAG Chatbot With LangChain",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://realpython.com/asteroids-game-python": {
+    "title": "Build an Asteroids Game With Python and Pygame",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent": {
+    "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T14:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it": {
+    "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T13:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-DRBD": {
+    "title": "Distributed Replicated Block Device \"DRBD\" Being Revived In Linux 7.5",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T12:57:22+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company": {
+    "title": "Prompt injection evals: Six models, one boundary, nothing left the company",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T12:30:00+00:00"
+  },
+  "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html": {
+    "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+    "source": "Schneier on Security",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T12:04:40+00:00"
+  },
+  "https://realpython.com/quizzes/build-llm-rag-chatbot-with-langchain": {
+    "title": "Quiz: Build an LLM RAG Chatbot With LangChain",
+    "source": "Real Python",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T12:00:00+00:00"
+  },
+  "https://openai.com/index/preserving-human-understanding": {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T12:00:00+00:00"
+  },
+  "https://neon.com/blog/build-a-software-factory-for-your-growth-experiments": {
+    "title": "Build a software factory for your growth experiments",
+    "source": "Neon Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T12:00:00+00:00"
+  },
+  "https://stratechery.com/2026/ai-computers": {
+    "title": "AI Computers",
+    "source": "Stratechery",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T11:45:43+00:00"
+  },
+  "https://www.phoronix.com/news/Intel-coretemp-New-Maintainers": {
+    "title": "Linux Has Maintainers Again For The Intel coretemp CPU Temperature Driver",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T11:31:22+00:00"
+  },
+  "https://www.phoronix.com/news/Haiku-OS-November-2026": {
+    "title": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T11:20:52+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-BRCMAX-RFC-Driver": {
+    "title": "BRCMAX Linux Driver Posted For Reverse-Engineered Broadcom BCM47622 802.11ax MAC",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T11:11:22+00:00"
+  },
+  "https://www.phoronix.com/news/Etnavk-Vivante-Vulkan-Driver": {
+    "title": "Etnavk Being Developed As New Mesa Vulkan Driver For Vivante GPUs",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T11:00:15+00:00"
+  },
+  "https://blog.sentry.io/using-application-metrics-to-understand-product-adoption": {
+    "title": "Using Application Metrics to understand product adoption",
+    "source": "Sentry Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T09:00:00+00:00"
+  },
+  "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026": {
+    "title": "BAIR at CDC 2026",
+    "source": "BAIR Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T09:00:00+00:00"
+  },
+  "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling": {
+    "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+    "source": "BAIR Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T08:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/PureDarwin-2026.12": {
+    "title": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code",
+    "source": "Phoronix",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T01:41:55+00:00"
+  },
+  "https://www.elastic.co/blog/observability-for-SIEM": {
+    "title": "A quiet SIEM isn't a healthy SIEM: See what’s missing with Elastic",
+    "source": "Elastic Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/mixi-codex": {
+    "title": "How teams across MIXI build software with Codex",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T00:00:00+00:00"
+  },
+  "https://go.dev/blog/llm-era": {
+    "title": "Go Contributions in the LLM Era",
+    "source": "Go Blog",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T00:00:00+00:00"
+  },
+  "https://discord.com/blog/discord-patch-notes-december-14-2026": {
+    "title": "Discord Patch Notes: December 14, 2026",
+    "source": "Discord Engineering",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T00:00:00+00:00"
+  },
+  "https://blog.python.org/2026/12/abi3t": {
+    "title": "Stable ABI for Free-Threaded Builds",
+    "source": "Python Insider",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-14T00:00:00+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/13/shot-scraper-video": {
+    "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-15T05:47:02.763863+00:00",
+    "published": "2026-12-13T23:45:15+00:00"
   }
 }
