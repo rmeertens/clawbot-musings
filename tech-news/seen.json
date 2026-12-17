@@ -141494,5 +141494,197 @@
     "source": "Fly.io Blog",
     "first_seen": "2026-12-16T19:11:45.164031+00:00",
     "published": "2026-12-16T00:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-Faster-Program-Loading": {
+    "title": "Linux Program Loading 2.7x To 11x Faster With Experimental Research",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-17T00:33:41+00:00"
+  },
+  "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data": {
+    "title": "A Framework for Anonymizing Unstructured Data",
+    "source": "Meta Engineering",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-17T00:30:37+00:00"
+  },
+  "https://lwn.net/Articles/1112856": {
+    "title": "[$] LWN.net Weekly Edition for December 17, 2026",
+    "source": "LWN.net",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-17T00:15:32+00:00"
+  },
+  "https://seclists.org/oss-sec/2026/q4/1214": {
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-17T00:04:32+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/16/datasette-enrichments": {
+    "title": "Datasette Enrichments (Datasette Advent Day 16)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T23:54:15+00:00"
+  },
+  "https://www.parl.ca/legisinfo/en/bill/45-1/c-22": {
+    "title": "Canada's Bill C-22 has received royal assent",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T23:47:06+00:00"
+  },
+  "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades": {
+    "title": "CU scientists discover first new land mammal from the US in 8 decades",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T23:45:36+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50927980": {
+    "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T23:44:46+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50927814": {
+    "title": "I don't want your goddamn Claude output",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T23:28:40+00:00"
+  },
+  "https://wisdomtable.ai": {
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T23:02:25+00:00"
+  },
+  "https://thenewstack.io/gemini-live-duplex-voice": {
+    "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+    "source": "The New Stack",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T23:01:14+00:00"
+  },
+  "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake": {
+    "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T22:28:20+00:00"
+  },
+  "https://thenewstack.io/anthropic-arm-hardware-standard": {
+    "title": "Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected",
+    "source": "The New Stack",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T22:25:06+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends": {
+    "title": "xkcd 3338: Internet Friends",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T22:17:40+00:00"
+  },
+  "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks": {
+    "title": "Building planetary resilience against disease outbreaks",
+    "source": "Google Research",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T21:50:44+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/announcing-valkey-9-2-for-amazon-elasticache": {
+    "title": "Announcing Valkey 9.2 for Amazon ElastiCache",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T21:21:54+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs": {
+    "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T20:36:31+00:00"
+  },
+  "https://dev.meta.ai/models/muse-ember": {
+    "title": "Muse Ember 1.1",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T20:31:53+00:00"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": {
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T20:07:25+00:00"
+  },
+  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "source": "DeepMind Blog",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T20:03:38+00:00"
+  },
+  "https://www.ownyourphone.org": {
+    "title": "Own Your Phone Initiative",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T19:58:25+00:00"
+  },
+  "https://www.php.net/archive/2026.php": {
+    "title": "Upcoming Critical PHP Security Release",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T19:56:01+00:00"
+  },
+  "https://lists.x.org/archives/xorg-announce/2026-December/003775.html": {
+    "title": "Xorg-Server 26.1.0",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T19:55:58+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock": {
+    "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T19:53:32+00:00"
+  },
+  "https://github.com/ClickHouse/ClickHouse/pull/140426": {
+    "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T19:34:37+00:00"
+  },
+  "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass": {
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T19:19:40+00:00"
+  },
+  "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": {
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T19:15:05+00:00"
+  },
+  "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse": {
+    "title": "RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T19:14:22+00:00"
+  },
+  "https://annas-archive.gl": {
+    "title": "The end of Anna's Archive",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T18:58:40+00:00"
+  },
+  "https://redis.io/blog/security-incident-redis-development-systems-122026": {
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T18:45:47+00:00"
+  },
+  "https://replit.com/blog/cloud-agents-code-review": {
+    "title": "Replit Cloud Agents can now review pull requests",
+    "source": "Replit Blog",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T17:00:00+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/16/sighting-420517649": {
+    "title": "California Brown Pelican",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-17T01:38:53.693187+00:00",
+    "published": "2026-12-16T16:35:00+00:00"
   }
 }
