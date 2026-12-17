@@ -141686,5 +141686,311 @@
     "source": "Simon Willison",
     "first_seen": "2026-12-17T01:38:53.693187+00:00",
     "published": "2026-12-16T16:35:00+00:00"
+  },
+  "https://replit.com/blog/openai-daybreak-early-access": {
+    "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
+    "source": "Replit Blog",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T16:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/systemd-263": {
+    "title": "systemd 263 Released With Initial Rust Code & Other New Additions",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T15:13:01+00:00"
+  },
+  "https://opencode.ai/changelog/v2.6.0": {
+    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T15:01:06+00:00"
+  },
+  "https://lwn.net/Articles/1114733": {
+    "title": "X.Org Xservers 26.1.0 released",
+    "source": "LWN.net",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:57:55+00:00"
+  },
+  "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about": {
+    "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:45:10+00:00"
+  },
+  "https://martinfowler.com/articles/never-send-slides/owning-the-story.html": {
+    "title": "Owning the story and outsourcing visuals to AI",
+    "source": "Martin Fowler",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:36:00+00:00"
+  },
+  "https://www.phoronix.com/news/AMD-GFX1260-LLVM": {
+    "title": "AMD GFX1260 Appears In LLVM Git For Future AMD APU With Instinct 400 Like Capabilities",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:35:50+00:00"
+  },
+  "https://www.phoronix.com/news/PHP-8.6.1-Released": {
+    "title": "PHP 8.6.1 Released With Latest Critical Security Fixes",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:30:25+00:00"
+  },
+  "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake": {
+    "title": "Bill C-22's passage is a generational mistake",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:24:52+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50936177": {
+    "title": "Gmail is still locking accounts out of the blue",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:24:41+00:00"
+  },
+  "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp": {
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:22:02+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50936068": {
+    "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:18:13+00:00"
+  },
+  "https://lwn.net/Articles/1114731": {
+    "title": "Security updates for Thursday",
+    "source": "LWN.net",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:07:47+00:00"
+  },
+  "https://www.allthingsdistributed.com/2026/12/the-jalopy-developer.html?utm_campaign=inbound&utm_source=rss": {
+    "title": "The jalopy developer",
+    "source": "All Things Distributed",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://realpython.com/tic-tac-toe-python": {
+    "title": "Build a Tic-Tac-Toe Game With Python and Tkinter",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://realpython.com/python-django-blog": {
+    "title": "Build a Blog Using Django, GraphQL, and Vue",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://realpython.com/python-complex-numbers": {
+    "title": "Simplify Complex Numbers With Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://realpython.com/prevent-python-sql-injection": {
+    "title": "Preventing SQL Injection Attacks With Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://realpython.com/pandas-python-explore-dataset": {
+    "title": "Using pandas and Python to Explore Your Dataset",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://realpython.com/git-worktree-ai-agents": {
+    "title": "How to Run Parallel AI Agents With Git Worktrees",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://realpython.com/flask-blueprint": {
+    "title": "Use a Flask Blueprint to Architect Your Applications",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://realpython.com/embedded-python": {
+    "title": "Embedded Python: Build a Game on the BBC micro:bit",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://realpython.com/add-python-to-path": {
+    "title": "How to Add Python to PATH",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": {
+    "title": "What artists taught us about creative tools in 2026",
+    "source": "Google AI Blog",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T14:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Ubuntu-Core-Manager": {
+    "title": "Ubuntu Core Manager To Help In Managing Snap-Focused Ubuntu Core Setups",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T13:57:41+00:00"
+  },
+  "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day": {
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T13:40:46+00:00"
+  },
+  "https://webkit.org/blog/18684/threaded-animations-in-safari-27-3": {
+    "title": "Threaded Animations in Safari 27.3",
+    "source": "WebKit Blog",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T13:00:44+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer": {
+    "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T12:30:00+00:00"
+  },
+  "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026": {
+    "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
+    "source": "PyTorch Blog",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T12:27:20+00:00"
+  },
+  "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html": {
+    "title": "New Cryptanalytic Results Against ECC",
+    "source": "Schneier on Security",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T12:06:30+00:00"
+  },
+  "https://realpython.com/quizzes/structuring-python-application": {
+    "title": "Quiz: Structuring a Python Application",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/git-worktree-ai-agents": {
+    "title": "Quiz: How to Run Parallel AI Agents With Git Worktrees",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/add-python-to-path": {
+    "title": "Quiz: How to Add Python to PATH",
+    "source": "Real Python",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T12:00:00+00:00"
+  },
+  "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html": {
+    "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T11:25:20+00:00"
+  },
+  "https://www.phoronix.com/news/VirtualBox-Fork-Likely": {
+    "title": "Former VirtualBox Developers Looking At Creating A Fork So It Won't \"Perish\"",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T11:21:08+00:00"
+  },
+  "https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral": {
+    "title": "GCC 17 Compiler Merges ACEv2 + AVX10.3, Intel Razor Lake & Coral Rapids Support",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T11:11:37+00:00"
+  },
+  "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce": {
+    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+    "source": "Stratechery",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T11:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Intel-IWD-Nine-Months-Nothing": {
+    "title": "Nine Months Have Now Passed Without Activity For Intel's IWD",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T10:54:23+00:00"
+  },
+  "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver": {
+    "title": "Snapdragon X2 Powered HP OmniBook 5 16 Seeing EC Linux Driver",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T10:41:34+00:00"
+  },
+  "https://news.ycombinator.com/item?id=50933107": {
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T09:18:12+00:00"
+  },
+  "https://devblogs.microsoft.com/oldnewthing/20261215-00?p=112952/": {
+    "title": "The case of the bug that caused network cards to catch fire",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T08:25:49+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account": {
+    "title": "What to do when you suspect a security event in your AWS account",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T02:31:25+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws": {
+    "title": "Accelerating PQC migration on AWS",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T01:58:49+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Feature-Preview": {
+    "title": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T01:58:21+00:00"
+  },
+  "https://www.pgbouncer.org/changelog.html": {
+    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T01:12:08+00:00"
+  },
+  "https://www.thoughtworks.com/insights/blog/data-strategy/what-is-data-poisoning": {
+    "title": "What is data poisoning? How attackers manipulate AI systems",
+    "source": "ThoughtWorks",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/perfectted": {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T00:00:00+00:00"
+  },
+  "https://nodeweekly.com/issues/652": {
+    "title": "What happened to Node in 2026",
+    "source": "Node Weekly",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T00:00:00+00:00"
+  },
+  "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4": {
+    "title": "Announcing rustup 1.29.4",
+    "source": "Rust Blog",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-17T00:00:00+00:00"
+  },
+  "https://windscribe.com/blog/windscribe-is-leaving-canada": {
+    "title": "Windscribe Is Leaving Canada",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-16T22:05:48+00:00"
+  },
+  "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack": {
+    "title": "Deprecating webpack support as Next.js moves to Turbopack",
+    "source": "Next.js Blog",
+    "first_seen": "2026-12-17T15:27:41.288731+00:00",
+    "published": "2026-12-16T18:00:00+00:00"
   }
 }
