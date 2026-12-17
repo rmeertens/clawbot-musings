@@ -141992,5 +141992,449 @@
     "source": "Next.js Blog",
     "first_seen": "2026-12-17T15:27:41.288731+00:00",
     "published": "2026-12-16T18:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler": {
+    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-18T01:00:00+00:00"
+  },
+  "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day": {
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "source": "GitHub Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T23:34:10+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "source": "Hugging Face Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T22:51:03+00:00"
+  },
+  "https://github.com/FedNazar/KittenRed": {
+    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T22:46:15+00:00"
+  },
+  "https://www.pangram.com/blog/false-positive-bounty-update-2026": {
+    "title": "Pangram Bounty Claimed",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T22:46:08+00:00"
+  },
+  "https://dotplane.ai/app": {
+    "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T22:45:21+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": {
+    "title": "UK mountains in the Grand Canyon",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T22:32:19+00:00"
+  },
+  "https://lukstei.com/dsh-plugins": {
+    "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T22:30:17+00:00"
+  },
+  "https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259": {
+    "title": "Release Notes for Safari Technology Preview 259",
+    "source": "WebKit Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T22:21:09+00:00"
+  },
+  "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit": {
+    "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T22:04:44+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/17/datasette-paper": {
+    "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T21:14:21+00:00"
+  },
+  "https://www.phoronix.com/news/Slim-Bootloader-26.06": {
+    "title": "Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T21:13:21+00:00"
+  },
+  "https://thenewstack.io/opencode-rust-desktop-rewrite": {
+    "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+    "source": "The New Stack",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T21:07:15+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick": {
+    "title": "Build and refine dashboards through conversation in AWS Quick",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T21:02:54+00:00"
+  },
+  "https://www.workatastartup.com/jobs/131519": {
+    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T21:00:10+00:00"
+  },
+  "https://nvd.nist.gov/vuln/detail/cve-2026-127227": {
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T20:44:55+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/database-cluster-groups-for-amazon-aurora-is-now-available-in-preview": {
+    "title": "Database cluster groups for Amazon Aurora is now available in preview",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T20:32:36+00:00"
+  },
+  "https://blog.magnolia-ca.eu/hello": {
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T20:30:57+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore": {
+    "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T20:05:31+00:00"
+  },
+  "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia": {
+    "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T20:00:00+00:00"
+  },
+  "https://thenewstack.io/data-masking-compliance-exceptions": {
+    "title": "How enterprises can close the data compliance gap in the age of AI",
+    "source": "The New Stack",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T19:50:04+00:00"
+  },
+  "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2": {
+    "title": "Ubuntu 27.04 Snapshot 2 Released For Testing",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T19:43:26+00:00"
+  },
+  "https://www.docker.com/blog/docker-sandboxes-cline": {
+    "title": "How to Use Docker Sandboxes with Cline",
+    "source": "Docker Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T19:30:00+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access": {
+    "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T19:29:22+00:00"
+  },
+  "https://thenewstack.io/letta-multi-model-swarm": {
+    "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
+    "source": "The New Stack",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T19:27:54+00:00"
+  },
+  "https://thenewstack.io/hydrolix-searchable-security-data": {
+    "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+    "source": "The New Stack",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T19:25:40+00:00"
+  },
+  "https://huggingface.co/blog/allenai/molmo3-vllm": {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "source": "Hugging Face Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T19:24:18+00:00"
+  },
+  "https://mojolang.org/releases/v1.3.0": {
+    "title": "Mojo v1.3.0",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T19:02:31+00:00"
+  },
+  "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one": {
+    "title": "Context is an enterprise-wide project, not a departmental one",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T19:00:00+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc": {
+    "title": "How we built a composable clinical data layer at Merck & Co., Inc.",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T18:37:53+00:00"
+  },
+  "https://mistral.ai/news/mistral-5": {
+    "title": "Mistral 5 Nano and Flash",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T18:33:57+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2": {
+    "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T18:31:34+00:00"
+  },
+  "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks": {
+    "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T18:30:00+00:00"
+  },
+  "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go": {
+    "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+    "source": "The Pragmatic Engineer",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T18:23:06+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence": {
+    "title": "How operations teams use AWS Quick to achieve operational excellence",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T18:12:48+00:00"
+  },
+  "https://www.databricks.com/blog/ai-investment-research-built-your-own-data": {
+    "title": "AI for investment research, built on your own data",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T18:10:00+00:00"
+  },
+  "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate": {
+    "title": "The Most Underestimated Dataset In Your Data Estate",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T18:00:00+00:00"
+  },
+  "https://thenewstack.io/meta-muse-realtime-voice": {
+    "title": "Meta makes the voice model that powers Muse available to developers",
+    "source": "The New Stack",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T18:00:00+00:00"
+  },
+  "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch": {
+    "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+    "source": "NVIDIA Developer Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T18:00:00+00:00"
+  },
+  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "source": "Hugging Face Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:52:43+00:00"
+  },
+  "https://pytorch.org/blog/pytorch-2-16-release-blog": {
+    "title": "PyTorch 2.16 Release Blog",
+    "source": "PyTorch Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:45:48+00:00"
+  },
+  "https://www.terra.security/blog/1leak-1password-autofill-leak": {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:43:42+00:00"
+  },
+  "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl": {
+    "title": "Flexible Floating Point Precision and Analysis in CCCL",
+    "source": "NVIDIA Developer Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:39:15+00:00"
+  },
+  "https://go.dev/doc/go1.28": {
+    "title": "Go 1.28 Release Candidate is released",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:08:18+00:00"
+  },
+  "https://www.anthropic.com/conjectures": {
+    "title": "Claude Conjectures",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:05:34+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models": {
+    "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:02+00:00"
+  },
+  "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent": {
+    "title": "How Databricks runs 700+ software factories on Omnigent",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:00+00:00"
+  },
+  "https://openai.com/index/global-post-election-report": {
+    "title": "Global post-election report",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:00+00:00"
+  },
+  "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark": {
+    "title": "How AI Protected helps creators share their work with an invisible watermark",
+    "source": "Dropbox Tech",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:00+00:00"
+  },
+  "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology": {
+    "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+    "source": "NVIDIA Developer Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql": {
+    "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s": {
+    "title": "1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows": {
+    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:00+00:00"
+  },
+  "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql": {
+    "title": "What’s new in PostgreSQL 19, now available in Cloud SQL",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:00+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app": {
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "source": "Google AI Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": {
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "source": "Google AI Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T17:00:00+00:00"
+  },
+  "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution": {
+    "title": "FanOut and FanIn: Two Shapes of Distribution",
+    "source": "ByteByteGo",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T16:30:41+00:00"
+  },
+  "https://www.docker.com/blog/docker-sandboxes-built-in-inference": {
+    "title": "Docker Sandboxes Now Come with Built-in Inference",
+    "source": "Docker Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T16:30:00+00:00"
+  },
+  "https://thenewstack.io/elastic-ai-sre-alerts": {
+    "title": "Why Elastic gives its AI a self-learning map before it investigates an alert",
+    "source": "The New Stack",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T16:30:00+00:00"
+  },
+  "https://aws.amazon.com/blogs/big-data/inside-the-amazon-opensearch-service-optimized-engine": {
+    "title": "Inside the Amazon OpenSearch Service optimized engine",
+    "source": "AWS Big Data Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T16:09:17+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training": {
+    "title": "Where to split large models across GPU nodes, Part 1: Training",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T16:07:20+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference": {
+    "title": "Where to split large models across GPU nodes, Part 2: Inference",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T16:07:06+00:00"
+  },
+  "https://www.phoronix.com/review/macos-gravity-linux-m4": {
+    "title": "macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux",
+    "source": "Phoronix",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T16:04:15+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer": {
+    "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T16:02:12+00:00"
+  },
+  "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx": {
+    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+    "source": "NVIDIA Developer Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T16:00:00+00:00"
+  },
+  "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay": {
+    "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+    "source": "NVIDIA Developer Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T16:00:00+00:00"
+  },
+  "https://lwn.net/Articles/1114741": {
+    "title": "Systemd v263 released",
+    "source": "LWN.net",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T15:53:34+00:00"
+  },
+  "https://opentelemetry.io/blog/2026/reliability-and-security-share-more-signals": {
+    "title": "Reliability and Security Share More Signals Than We Think",
+    "source": "OpenTelemetry Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T15:52:54+00:00"
+  },
+  "https://tailscale.com/blog/rune-remote-workspace-tsnet": {
+    "title": "Your workstation, wherever your laptop is: Rune's Tailscale integration",
+    "source": "Tailscale Blog",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T15:45:00+00:00"
+  },
+  "https://thenewstack.io/elastic-metrics-cloud-outages": {
+    "title": "When you can see everything, why is an outage so hard to explain?",
+    "source": "The New Stack",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T15:30:00+00:00"
+  },
+  "https://lwn.net/Articles/1112005": {
+    "title": "[$] The trouble with FUSE mounts in user namespaces",
+    "source": "LWN.net",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T15:27:30+00:00"
+  },
+  "https://github.com/RemiFM/USB-LiDAR-VL53L9": {
+    "title": "USB Lidar",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T15:17:25+00:00"
+  },
+  "https://openii.gs": {
+    "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T14:31:16+00:00"
+  },
+  "https://www.bxfoundry.com/bx3d": {
+    "title": "BX3D Engine for NES",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-17T23:58:33.441726+00:00",
+    "published": "2026-12-17T14:05:39+00:00"
   }
 }
