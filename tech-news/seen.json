@@ -143798,5 +143798,83 @@
     "source": "Hacker News (front)",
     "first_seen": "2026-12-20T18:57:28.651525+00:00",
     "published": "2026-12-19T02:13:35+00:00"
+  },
+  "https://www.petervijeh.com/projects/hacks-and-outages": {
+    "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T23:18:37+00:00"
+  },
+  "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
+    "title": "Unexpected goal drift during use of an internal model",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T23:00:07+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component": {
+    "title": "The  Web Component (Datasette Advent Day 20)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T22:50:17+00:00"
+  },
+  "https://lwn.net/Articles/1115143": {
+    "title": "The 7.4 kernel has been released",
+    "source": "LWN.net",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T21:16:49+00:00"
+  },
+  "https://thejpster.org.uk/blog/blog-2026-12-16": {
+    "title": "An Unneccessary Number of Alphas",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T21:04:16+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.4-Released": {
+    "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+    "source": "Phoronix",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T20:53:35+00:00"
+  },
+  "https://github.com/wojfil/iskierka": {
+    "title": "Iskierka – programming language for synthetic data generation",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T20:53:11+00:00"
+  },
+  "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux": {
+    "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+    "source": "Phoronix",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T20:02:14+00:00"
+  },
+  "https://paul.koeck.dev/writeups/gemini-chat-titles": {
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T19:52:05+00:00"
+  },
+  "https://thenewstack.io/ory-ai-agent-permissions": {
+    "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+    "source": "The New Stack",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T19:30:00+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-KSMBD": {
+    "title": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
+    "source": "Phoronix",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T18:55:57+00:00"
+  },
+  "https://octopus-os.si/experiments/silent-earth": {
+    "title": "What models do when humanity disappears",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T18:09:31+00:00"
+  },
+  "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship": {
+    "title": "Remediation as a service: turning security findings into changes teams can ship",
+    "source": "ThoughtWorks",
+    "first_seen": "2026-12-20T23:59:17.297784+00:00",
+    "published": "2026-12-20T00:00:00+00:00"
   }
 }
