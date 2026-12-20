@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:44:30Z",
+  "generated_at": "2026-12-20T11:19:10Z",
   "count": 152,
   "results": [
     {
@@ -778,7 +778,7 @@
       "osm_type": "relation",
       "osm_id": 17961901,
       "perimeter_m": 2007.8,
-      "area_m2": 37794.6,
+      "area_m2": 37800.9,
       "Q": 0.1178,
       "rank": 78
     },
@@ -938,8 +938,8 @@
       "osm_type": "relation",
       "osm_id": 16224126,
       "perimeter_m": 4472.5,
-      "area_m2": 142397.1,
-      "Q": 0.0895,
+      "area_m2": 141642.0,
+      "Q": 0.089,
       "rank": 94
     },
     {
@@ -1477,7 +1477,7 @@
       "raw_name": "Bicester Parkrun",
       "osm_type": "relation",
       "osm_id": 7326870,
-      "perimeter_m": 4891.4,
+      "perimeter_m": 4894.7,
       "area_m2": 0.0,
       "Q": 0.0,
       "rank": 148
