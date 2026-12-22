@@ -144332,5 +144332,311 @@
     "source": "Hacker News (front)",
     "first_seen": "2026-12-21T18:18:36.401223+00:00",
     "published": "2026-12-21T00:22:16+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem": {
+    "title": "Linux 7.5 Prepares Attestation Subsystem",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-22T02:00:44+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust": {
+    "title": "Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-22T01:35:15+00:00"
+  },
+  "https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8": {
+    "title": "Intel's Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-22T01:20:02+00:00"
+  },
+  "https://mesmer.tools/free-tools/tts-generator": {
+    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-22T00:48:53+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/21/claude-5-6": {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-22T00:09:39+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/21/artificial-analysis": {
+    "title": "Quoting Artificial Analysis",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T23:59:32+00:00"
+  },
+  "https://twitter.com/littmath/status/2135122318204526837": {
+    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T23:59:00+00:00"
+  },
+  "https://github.com/apple/container": {
+    "title": "Apple Container",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T23:42:42+00:00"
+  },
+  "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1": {
+    "title": "Opus 5.6 can't write a tokenizer",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T23:34:20+00:00"
+  },
+  "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge": {
+    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "source": "Krebs on Security",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T23:05:56+00:00"
+  },
+  "https://iacr.org/policy/ai_statement.html": {
+    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T22:56:11+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape": {
+    "title": "Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T22:42:29+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3": {
+    "title": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T22:26:26+00:00"
+  },
+  "https://liorpachter.wordpress.com/2026/12/21/affine-transformations": {
+    "title": "The unreasonable effectiveness of affine transformations",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T22:14:26+00:00"
+  },
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months": {
+    "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T22:00:36+00:00"
+  },
+  "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence": {
+    "title": "Hardening Neural Networks for Space",
+    "source": "BAIR Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T21:30:00+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation": {
+    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T21:20:55+00:00"
+  },
+  "https://www.spacex.com/launches/starship-flight-16": {
+    "title": "Starship Flight 16",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T21:10:34+00:00"
+  },
+  "https://www.docker.com/blog/how-to-sandbox-claude-code": {
+    "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+    "source": "Docker Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T21:04:02+00:00"
+  },
+  "https://support.apple.com/en-us/150285": {
+    "title": "macOS Golden Gate 27.3.1 Released",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:56:46+00:00"
+  },
+  "https://bair.berkeley.edu/blog/2026/12/21/population-serving": {
+    "title": "Learning Continually from Inference Compute",
+    "source": "BAIR Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:54:00+00:00"
+  },
+  "https://www.jonat.li/writing/share-your-traces": {
+    "title": "Don't cancel your subscriptions, open-source your traces",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:45:25+00:00"
+  },
+  "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud": {
+    "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
+    "source": "Docker Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:43:27+00:00"
+  },
+  "https://google.github.io/GNM": {
+    "title": "GNM – Google's new open-source 3D digital human head engine",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:41:55+00:00"
+  },
+  "https://martinfowler.com/fragments/2026-12-21.html": {
+    "title": "Fragments: December 21",
+    "source": "Martin Fowler",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:38:00+00:00"
+  },
+  "https://thenewstack.io/gpt62-cyber-binary-scanning": {
+    "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+    "source": "The New Stack",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:30:00+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/21/datasette-files": {
+    "title": "Datasette Files (Datasette Advent Day 21)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:27:51+00:00"
+  },
+  "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix": {
+    "title": "Deploying durable Kubernetes in the AI era",
+    "source": "The New Stack",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:22:23+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash": {
+    "title": "Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:06:31+00:00"
+  },
+  "https://thenewstack.io/qwen4-hugging-face-malware": {
+    "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+    "source": "The New Stack",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T20:00:00+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws": {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:58:28+00:00"
+  },
+  "https://commontraces.org": {
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:52:37+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore": {
+    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:48:44+00:00"
+  },
+  "https://lwn.net/Articles/1115634": {
+    "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+    "source": "LWN.net",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:48:17+00:00"
+  },
+  "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:36:02+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Drops-OMFS": {
+    "title": "Linux 7.5 Gets Rid Of The Long Obsolete OMFS File-System",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:35:22+00:00"
+  },
+  "https://thenewstack.io/claude-3d-builds-cad": {
+    "title": "Anthropic’s Claude can now design 3D objects and simulate how they work",
+    "source": "The New Stack",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:30:00+00:00"
+  },
+  "https://thenewstack.io/anthropic-opus-sonnet-5-6": {
+    "title": "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+    "source": "The New Stack",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:30:00+00:00"
+  },
+  "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum": {
+    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:10:16+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making": {
+    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:01:49+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift": {
+    "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T19:00:09+00:00"
+  },
+  "https://www.databricks.com/blog/insights-powered-diagnostics": {
+    "title": "Insights Powered by Diagnostics",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T18:59:19+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": {
+    "title": "Cyber security LLM training and long-context inference at TrendAI",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T18:57:41+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos": {
+    "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T18:55:13+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope": {
+    "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T18:41:58+00:00"
+  },
+  "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable": {
+    "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+    "source": "Kubernetes Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T18:30:00+00:00"
+  },
+  "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford": {
+    "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T18:23:27+00:00"
+  },
+  "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4": {
+    "title": "Building a Real-Time Ads Entity Graph",
+    "source": "Netflix Tech Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T18:20:37+00:00"
+  },
+  "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9": {
+    "title": "QR scanning, photo effects, and live filters in CameraView v9",
+    "source": "MS .NET Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T18:05:00+00:00"
+  },
+  "https://antigravity.google/blog/antigravity-mobile": {
+    "title": "Google Antigravity on Android and iOS",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T17:48:14+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "source": "Google AI Blog",
+    "first_seen": "2026-12-22T02:27:05.060399+00:00",
+    "published": "2026-12-21T16:00:00+00:00"
   }
 }
