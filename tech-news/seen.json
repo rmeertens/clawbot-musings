@@ -144638,5 +144638,395 @@
     "source": "Google AI Blog",
     "first_seen": "2026-12-22T02:27:05.060399+00:00",
     "published": "2026-12-21T16:00:00+00:00"
+  },
+  "https://lwn.net/Articles/1115788": {
+    "title": "Zotero 11 released",
+    "source": "LWN.net",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T16:14:34+00:00"
+  },
+  "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": {
+    "title": "What if your data analytics agent can learn in between requests?",
+    "source": "GitHub Blog",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T16:00:00+00:00"
+  },
+  "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping": {
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "source": "Google Research",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T15:57:40+00:00"
+  },
+  "https://www.phoronix.com/review/apple-m4-amd-nvidia-linux": {
+    "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T15:55:27+00:00"
+  },
+  "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2": {
+    "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+    "source": "The Pragmatic Engineer",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T15:35:03+00:00"
+  },
+  "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns": {
+    "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T15:33:22+00:00"
+  },
+  "https://thenewstack.io/ai-agent-kill-switch": {
+    "title": "The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped",
+    "source": "The New Stack",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T15:30:00+00:00"
+  },
+  "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue": {
+    "title": "Coding agents are giving everyone decision fatigue",
+    "source": "Stack Overflow Blog",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T15:14:37+00:00"
+  },
+  "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th": {
+    "title": "Winter Break: December 22nd to January 4th",
+    "source": "Stratechery",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T15:04:04+00:00"
+  },
+  "https://lwn.net/Articles/1114205": {
+    "title": "[$] Finding human contributors in the age of LLMs",
+    "source": "LWN.net",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:47:13+00:00"
+  },
+  "https://lwn.net/Articles/1115784": {
+    "title": "openSUSE governance referendum 2026 results",
+    "source": "LWN.net",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:45:40+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.3-LTS-Confirmed": {
+    "title": "Linux 7.3 Confirmed As This Year's LTS Kernel",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:44:02+00:00"
+  },
+  "https://thenewstack.io/acquisition-data-debt-ai": {
+    "title": "Your AI agents don’t know about the hidden data debt of an acquisition",
+    "source": "The New Stack",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:30:00+00:00"
+  },
+  "https://lwn.net/Articles/1115783": {
+    "title": "Stenberg: curl 2026 unwrapped with graphs",
+    "source": "LWN.net",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:20:24+00:00"
+  },
+  "https://www.phoronix.com/news/Aurora-Silicon-Beta": {
+    "title": "Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:10:03+00:00"
+  },
+  "https://www.intechopen.com/chapters/1241764": {
+    "title": "Endometriosis: A Cancer-Like Phenomenon",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:08:25+00:00"
+  },
+  "https://apollo.rokas.dev": {
+    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:07:34+00:00"
+  },
+  "https://lwn.net/Articles/1115782": {
+    "title": "Security updates for Tuesday",
+    "source": "LWN.net",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:06:39+00:00"
+  },
+  "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": {
+    "title": "Bringing real-time security oversight to AI agents",
+    "source": "DeepMind Blog",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:02:46+00:00"
+  },
+  "https://realpython.com/python-zipfile": {
+    "title": "Python's zipfile: Manipulate Your ZIP Files Efficiently",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://realpython.com/python-typer-cli": {
+    "title": "Build a Command-Line To-Do App With Python and Typer",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://realpython.com/python-math-module": {
+    "title": "The Python math Module: Everything You Need to Know",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://realpython.com/python-defaultdict": {
+    "title": "Using the Python defaultdict Type for Handling Missing Keys",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://realpython.com/mandelbrot-set-python": {
+    "title": "Draw the Mandelbrot Set in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://realpython.com/django-template-custom-tags-filters": {
+    "title": "Django Templates: Implementing Custom Tags and Filters",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://realpython.com/django-social-post-3": {
+    "title": "Build and Handle POST Requests in Django – Part 3",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://realpython.com/django-social-network-1": {
+    "title": "Build a Social Network With Django – Part 1",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://realpython.com/django-social-front-end-2": {
+    "title": "Build a Django Front End With Bulma – Part 2",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://realpython.com/django-social-forms-4": {
+    "title": "Build and Submit HTML Forms With Django – Part 4",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://realpython.com/courses/creating-hash-table-python-tdd": {
+    "title": "Creating a Hash Table in Python Using TDD",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T14:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Google-VROOOM-Vulkan": {
+    "title": "Google VROOOM: New Vulkan Rust Driver In Development",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T13:39:04+00:00"
+  },
+  "https://aurorasilicon.org": {
+    "title": "Linux on Apple Silicon M1-M6",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T13:38:26+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Power-Management": {
+    "title": "Linux 7.5 Power Management Enables CPPC Boost By Default, OSPM Nominal Perf Reg",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T13:24:55+00:00"
+  },
+  "https://www.phoronix.com/news/Arch-Linux-AUR-When-Ready": {
+    "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T12:36:26+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city": {
+    "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/python-urllib-request": {
+    "title": "Quiz: HTTP Requests With Python's urllib.request",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/creating-hash-table-python-tdd": {
+    "title": "Quiz: Creating a Hash Table in Python Using TDD",
+    "source": "Real Python",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T12:00:00+00:00"
+  },
+  "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox": {
+    "title": "Escaping the Lean web editor's sandbox",
+    "source": "Trail of Bits",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T12:00:00+00:00"
+  },
+  "https://www.vals.ai/research/hand-built-language-model": {
+    "title": "A Language Model Built by Hand",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T11:50:33+00:00"
+  },
+  "https://developer.bosch-homecomfortgroup.com": {
+    "title": "Bosch launches official heat pump APIs for local and remote access",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T11:36:06+00:00"
+  },
+  "https://www.phoronix.com/news/Mesa-26.3.3-Released": {
+    "title": "Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T11:17:28+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Kbuild-Perf": {
+    "title": "Linux 7.5 Kernel Will Be Compiling Faster With Latest Kbuild Optimizations",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T11:09:00+00:00"
+  },
+  "https://www.phoronix.com/news/CachyOS-More-LInux-7.4-Perf": {
+    "title": "CachyOS Squeezing More Performance Out Of Its Linux 7.4 Kernel",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T10:54:06+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-More-AMD-EILVT": {
+    "title": "Linux 7.5 Ready For New AMD CPUs With More EILVT Registers",
+    "source": "Phoronix",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T10:38:19+00:00"
+  },
+  "https://xlii.space/eng/little-gift-inboxctl": {
+    "title": "A Little Gift: Inboxctl",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T10:27:33+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51004152": {
+    "title": "Astra Refuses to Write Code",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T09:46:26+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51004044": {
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T09:36:14+00:00"
+  },
+  "https://thenewstack.io/openrouter-canary-tokens-zdr": {
+    "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+    "source": "The New Stack",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T08:00:56+00:00"
+  },
+  "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb?source=rss----25cd379abb8---4": {
+    "title": "When simple beats optimal: how Lyft designs its airport marketplace",
+    "source": "Lyft Engineering",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T07:40:38+00:00"
+  },
+  "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8?source=rss----25cd379abb8---4": {
+    "title": "From bandits to production: lessons from Lyft’s ML infrastructure journey",
+    "source": "Lyft Engineering",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T07:38:42+00:00"
+  },
+  "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422?source=rss----25cd379abb8---4": {
+    "title": "What it takes to ship ETA models that 30 Lyft services depend on",
+    "source": "Lyft Engineering",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T07:36:58+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51002983": {
+    "title": "I'm canceling my Anthropic Max subscription",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T07:34:38+00:00"
+  },
+  "https://www.zotero.org/blog/zotero-11": {
+    "title": "Zotero 11",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T07:32:58+00:00"
+  },
+  "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224?source=rss----25cd379abb8---4": {
+    "title": "From your ETA to your price: the machine learning behind every Lyft ride",
+    "source": "Lyft Engineering",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T07:31:47+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51002896": {
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T07:21:28+00:00"
+  },
+  "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": {
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T06:05:14+00:00"
+  },
+  "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks": {
+    "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T05:48:35+00:00"
+  },
+  "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations": {
+    "title": "Can physics fix your LLM's hallucinations?",
+    "source": "Stack Overflow Blog",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T05:40:00+00:00"
+  },
+  "https://www.beautifulpublicdata.com/places-renamed": {
+    "title": "A map of almost 40k places in the US that have been renamed",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T02:39:45+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51000903": {
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T02:25:42+00:00"
+  },
+  "https://mutable.cc/blog/deepseek-is-crushing-anthropic": {
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T02:18:16+00:00"
+  },
+  "https://www.kimi.ai/blog/kimi-k3-2-flash": {
+    "title": "Kimi K3.2 Flash",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T02:10:43+00:00"
+  },
+  "https://www.elastic.co/blog/elastic-stack-9-5-9-released": {
+    "title": "Elastic Stack 9.5.9 released",
+    "source": "Elastic Blog",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T00:00:00+00:00"
+  },
+  "https://www.elastic.co/blog/elastic-stack-8-19-27-released": {
+    "title": "Elastic Stack 8.19.27 released",
+    "source": "Elastic Blog",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T00:00:00+00:00"
+  },
+  "https://openai.com/index/opening-an-openai-office-in-canada": {
+    "title": "Opening an OpenAI Office in Canada",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-22T16:16:37.302918+00:00",
+    "published": "2026-12-22T00:00:00+00:00"
   }
 }
