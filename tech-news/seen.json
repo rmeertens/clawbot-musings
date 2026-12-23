@@ -145028,5 +145028,323 @@
     "source": "OpenAI Blog",
     "first_seen": "2026-12-22T16:16:37.302918+00:00",
     "published": "2026-12-22T00:00:00+00:00"
+  },
+  "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense": {
+    "title": "Reclaiming the Home-Field Advantage in Cyber Defense",
+    "source": "Replit Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-23T16:00:00+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51016411": {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-23T00:28:03+00:00"
+  },
+  "https://jaronpate.com/writing/2026/letting-go": {
+    "title": "Letting Go of an Identity",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-23T00:22:09+00:00"
+  },
+  "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf": {
+    "title": "What made Bell Labs special? (2012) [pdf]",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-23T00:16:32+00:00"
+  },
+  "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs": {
+    "title": "A woman who mapped the moon",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-23T00:08:06+00:00"
+  },
+  "https://www.deadlanguagesociety.com/p/i-love-you-william-morris": {
+    "title": "I love you, William Morris",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-23T00:06:52+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/22/datasette-export-database": {
+    "title": "datasette-export-database 0.3a3",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T23:57:20+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/22/llm-anthropic": {
+    "title": "llm-anthropic 0.32",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T23:53:09+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/22/asgi-gzip": {
+    "title": "asgi-gzip 0.4",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T23:49:26+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": {
+    "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T23:26:22+00:00"
+  },
+  "https://www.cia.gov/legacy/museum/artifact/insectothopter": {
+    "title": "Insectothopter, a tiny robot from the 70s by the CIA",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T23:19:13+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock": {
+    "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T23:03:22+00:00"
+  },
+  "https://johnaugust.com/2026/web-images-quietly-leak-private-information": {
+    "title": "Web images leak private information",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T22:58:55+00:00"
+  },
+  "https://www.phoronix.com/news/Microsoft-LiteBox-0.2": {
+    "title": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS",
+    "source": "Phoronix",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T22:53:00+00:00"
+  },
+  "https://tellviolet.com": {
+    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T22:48:24+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock": {
+    "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T22:45:37+00:00"
+  },
+  "https://openai.com/index/openai-safety-cases-update": {
+    "title": "An update on OpenAI's approach to safety cases",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T22:40:46+00:00"
+  },
+  "https://social.anoxinon.de/@Codeberg/117831508891479730": {
+    "title": "Forgejo source repository compromised by disgruntled contributor",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T22:36:08+00:00"
+  },
+  "https://mistral.ai/pricing": {
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T22:02:33+00:00"
+  },
+  "https://lwn.net/Articles/1115798": {
+    "title": "Unpatched vulnerability affecting Forgejo instances",
+    "source": "LWN.net",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T21:55:36+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug": {
+    "title": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
+    "source": "Phoronix",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T21:45:00+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore": {
+    "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T21:40:14+00:00"
+  },
+  "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems": {
+    "title": "Post-Millennium Problems",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T21:39:26+00:00"
+  },
+  "https://arxiv.org/abs/2612.32595": {
+    "title": "Making AI represent knowledge more accurately using less space",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T21:20:14+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore": {
+    "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T21:07:23+00:00"
+  },
+  "https://aws.amazon.com/blogs/compute/using-cloudevents-with-the-amazon-eventbridge-custom-event-bus": {
+    "title": "Using CloudEvents with the Amazon EventBridge Custom event bus",
+    "source": "AWS Compute Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T21:05:11+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing": {
+    "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T21:01:44+00:00"
+  },
+  "https://blog.cloudflare.com/autonomous-waf": {
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "source": "Cloudflare Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T20:50:57+00:00"
+  },
+  "https://github.com/anomalyco/blood": {
+    "title": "The Blood programming language",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T20:37:35+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Media": {
+    "title": "New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing",
+    "source": "Phoronix",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T20:35:51+00:00"
+  },
+  "https://openrouter.ai/blog/announcements/verified-zdr": {
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T20:33:31+00:00"
+  },
+  "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers": {
+    "title": "My challenge to everyone making TLA+ model checkers",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T20:30:35+00:00"
+  },
+  "https://github.com/anthropics/crypto-notes": {
+    "title": "Anthropic's Crypto-Notes",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T19:56:29+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Platform-Profile": {
+    "title": "Platform Profile Handling Overhauled In Linux 7.5",
+    "source": "Phoronix",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T19:50:57+00:00"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson": {
+    "title": "Google got Gemini back to the frontier",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T19:47:35+00:00"
+  },
+  "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
+    "title": "Starship Caught",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T19:46:26+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge": {
+    "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T19:42:53+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey": {
+    "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T19:38:45+00:00"
+  },
+  "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations": {
+    "title": "I do not consent to be governed by AI corporations",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T19:28:08+00:00"
+  },
+  "https://openai.com/index/chatgpt-financial-services-updates": {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T19:00:00+00:00"
+  },
+  "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope": {
+    "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
+    "source": "AWS Security Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T18:52:55+00:00"
+  },
+  "https://thenewstack.io/deepmind-security-oversight-agent": {
+    "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
+    "source": "The New Stack",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T18:33:41+00:00"
+  },
+  "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha": {
+    "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+    "source": "Kubernetes Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T18:30:00+00:00"
+  },
+  "https://blog.cloudflare.com/dos-protection-stun-turn": {
+    "title": "How we built UDP flood protection for Cloudflare Realtime",
+    "source": "Cloudflare Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T18:28:16+00:00"
+  },
+  "https://thenewstack.io/replit-billing-agent-swarms": {
+    "title": "Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through",
+    "source": "The New Stack",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T17:48:03+00:00"
+  },
+  "https://thenewstack.io/claude-code-antigravity-codex-open-source": {
+    "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
+    "source": "The New Stack",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T17:13:30+00:00"
+  },
+  "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks": {
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "source": "Cloudflare Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T17:10:18+00:00"
+  },
+  "https://www.docker.com/blog/my-2026-in-agents": {
+    "title": "My 2026 in Agents",
+    "source": "Docker Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T17:00:00+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore": {
+    "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T16:48:34+00:00"
+  },
+  "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching": {
+    "title": "How To Make A Stronger Model By Stitching Together Multiple Models",
+    "source": "ByteByteGo",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T16:30:46+00:00"
+  },
+  "https://thenewstack.io/enterprise-ai-shifts-2027": {
+    "title": "What I expect from enterprise AI in 2027",
+    "source": "The New Stack",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T16:30:00+00:00"
+  },
+  "https://machinelearning.apple.com/research/co-evolving-generative-retriever": {
+    "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+    "source": "Apple ML Journal",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T00:00:00+00:00"
+  },
+  "https://discord.com/blog/discord-update-december-22-2026": {
+    "title": "Discord Update: December 22, 2026",
+    "source": "Discord Engineering",
+    "first_seen": "2026-12-23T00:50:45.919737+00:00",
+    "published": "2026-12-22T00:00:00+00:00"
   }
 }
