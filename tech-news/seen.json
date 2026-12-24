@@ -145682,5 +145682,275 @@
     "source": "Simon Willison",
     "first_seen": "2026-12-23T16:03:45.731239+00:00",
     "published": "2026-12-22T23:58:27+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/23/datasette-edit": {
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T23:55:15+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": {
+    "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T23:54:25+00:00"
+  },
+  "https://micjm.com/blog/opus-5.6-most-condescending": {
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T23:53:32+00:00"
+  },
+  "https://devin.ai/blog/neon-vs-opus": {
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T23:51:07+00:00"
+  },
+  "https://www.phoronix.com/news/GNU-Coreutils-9.13": {
+    "title": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
+    "source": "Phoronix",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T23:40:08+00:00"
+  },
+  "https://lithowar.com/stand-with-asml": {
+    "title": "I Stand with ASML",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T23:10:10+00:00"
+  },
+  "https://runbeyondreality.com": {
+    "title": "Ono-Sendai Model 7",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T23:06:06+00:00"
+  },
+  "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context": {
+    "title": "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
+    "source": "AWS Big Data Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T23:02:13+00:00"
+  },
+  "https://thenewstack.io/rust-beats-cuda-gpus": {
+    "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
+    "source": "The New Stack",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T22:25:48+00:00"
+  },
+  "https://pion.ly/blog/the-tragedy-of-webrtc": {
+    "title": "The Tragedy of WebRTC",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T22:12:22+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Non-MM": {
+    "title": "Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option",
+    "source": "Phoronix",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T22:02:48+00:00"
+  },
+  "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf": {
+    "title": "Ironies of Automation [pdf]",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T21:53:41+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": {
+    "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T21:52:19+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud": {
+    "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T21:49:43+00:00"
+  },
+  "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e": {
+    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T21:18:15+00:00"
+  },
+  "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men": {
+    "title": "Exercise does not cause Atrial Fibrillation in men",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T21:04:41+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics": {
+    "title": "Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T21:01:31+00:00"
+  },
+  "https://pagedout.institute/download/PagedOut_010.pdf": {
+    "title": "Paged Out Issue #10 [pdf]",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T20:57:30+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51028704": {
+    "title": "Ask HN: Books where one page holds what took you years to learn?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T20:49:18+00:00"
+  },
+  "https://hexagonmath.org/2612.06298v1": {
+    "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T20:45:35+00:00"
+  },
+  "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering": {
+    "title": "Perplexity for Engineering",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T20:41:53+00:00"
+  },
+  "https://blog.cloudflare.com/tepd-disaggregation": {
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "source": "Cloudflare Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T20:11:04+00:00"
+  },
+  "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html": {
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T20:02:11+00:00"
+  },
+  "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T19:56:25+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51027707": {
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T19:26:21+00:00"
+  },
+  "https://longnow.org/ideas/digital-monasticism-benedict-john-last": {
+    "title": "The Technobenedictine Way",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T19:21:30+00:00"
+  },
+  "https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan": {
+    "title": "Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan",
+    "source": "AWS Big Data Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T19:19:18+00:00"
+  },
+  "https://www.phoronix.com/review/apple-m6-mac-mini-linux": {
+    "title": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
+    "source": "Phoronix",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T19:12:07+00:00"
+  },
+  "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits": {
+    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+    "source": "Kubernetes Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T18:30:00+00:00"
+  },
+  "https://thenewstack.io/metr-anthropic-agent-monitoring": {
+    "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+    "source": "The New Stack",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T18:11:58+00:00"
+  },
+  "https://quin.fyi/posts/skymall.html": {
+    "title": "What happened to SkyMall's IP addresses?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T17:58:39+00:00"
+  },
+  "https://www.adriankrebs.ch/hn-lab-sentiment": {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T17:46:50+00:00"
+  },
+  "https://lwn.net/Articles/1113188": {
+    "title": "[$] LWN's 2026 retrospective",
+    "source": "LWN.net",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T17:30:02+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Networking": {
+    "title": "Linux 7.5 Networking Merges Initial Infrastructure For QUIC, More WiFi 8",
+    "source": "Phoronix",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T17:24:15+00:00"
+  },
+  "https://www.baseten.co/blog/inference-engineering-for-decision-models": {
+    "title": "Inference engineering for decision models",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T17:15:15+00:00"
+  },
+  "https://eieio.games/shellvetica": {
+    "title": "Shellvetica",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T17:13:48+00:00"
+  },
+  "https://thenewstack.io/claude-opus-5-6-tested": {
+    "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+    "source": "The New Stack",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T17:00:00+00:00"
+  },
+  "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap": {
+    "title": "Mind the gap: Closing the AI trust gap for developers",
+    "source": "Stack Overflow Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T16:59:22+00:00"
+  },
+  "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context": {
+    "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
+    "source": "AWS Big Data Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T16:30:13+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": {
+    "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T16:21:50+00:00"
+  },
+  "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality": {
+    "title": "Mind the gap between rocket ships and reality",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T16:00:00+00:00"
+  },
+  "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp": {
+    "title": "Shaping how AI tools save files: Building the MCP upload standard with Claude",
+    "source": "Dropbox Tech",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T16:00:00+00:00"
+  },
+  "https://neon.com/blog/neon-realtime-query-driven-sync": {
+    "title": "Let your queries decide what to load: Neon Realtime now supports query-driven sync",
+    "source": "Neon Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T12:00:00+00:00"
+  },
+  "https://openai.com/index/animating-worlds": {
+    "title": "Animating worlds",
+    "source": "OpenAI Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T00:00:00+00:00"
+  },
+  "https://fly.io/blog/a-penny-for-your-bots": {
+    "title": "A Penny for Your Bots",
+    "source": "Fly.io Blog",
+    "first_seen": "2026-12-24T00:58:24.289679+00:00",
+    "published": "2026-12-23T00:00:00+00:00"
   }
 }
