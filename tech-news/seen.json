@@ -146342,5 +146342,269 @@
     "source": "Stack Overflow Blog",
     "first_seen": "2026-12-25T00:55:48.959153+00:00",
     "published": "2026-12-23T21:59:06+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/25/pelican-brass-band": {
+    "title": "Pelican brass band Christmas carols",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T15:45:33+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51050528": {
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T15:34:21+00:00"
+  },
+  "https://www.phoronix.com/review/bcachefs-openzfs-2026": {
+    "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
+    "source": "Phoronix",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T15:28:00+00:00"
+  },
+  "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": {
+    "title": "The Grug Brained AI-Developer: An LLM Appendix",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T14:59:14+00:00"
+  },
+  "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793": {
+    "title": "Found a backdoor on my NixOS laptop",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T14:59:10+00:00"
+  },
+  "https://crypto.news/coinbase-confirms-corporate-funds-theft": {
+    "title": "Coinbase Hack – $80M+ Stolen",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T14:24:43+00:00"
+  },
+  "https://lwn.net/Articles/1116495": {
+    "title": "Security updates for Friday",
+    "source": "LWN.net",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T14:24:02+00:00"
+  },
+  "https://github.com/cl3m/swift-native": {
+    "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T14:02:29+00:00"
+  },
+  "https://codewithrails.com/blog/ruby-4-1-whats-new": {
+    "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T14:00:12+00:00"
+  },
+  "https://www.phoronix.com/news/Ruby-4.1-Released": {
+    "title": "Ruby 4.1 Released With Faster ZJIT, Lower RAM Use & PQC",
+    "source": "Phoronix",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T14:00:00+00:00"
+  },
+  "https://realpython.com/ai-news-weekly-2026-12-25": {
+    "title": "Anthropic's New AI Models Can Break Apps Built on Old Ones",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T14:00:00+00:00"
+  },
+  "https://grugbrain.dev": {
+    "title": "The Grug Brained Developer",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T13:35:44+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Intel-TDX": {
+    "title": "Linux 7.5 Adapts To Intel TDX Modules Growing Too Large",
+    "source": "Phoronix",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T13:29:00+00:00"
+  },
+  "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released": {
+    "title": "Ruby 4.1.0 Released",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T13:10:21+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-RISC-V": {
+    "title": "Linux 7.5 Finally Makes It Easy To Check RISC-V RVA23 Support",
+    "source": "Phoronix",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T13:08:00+00:00"
+  },
+  "https://hol.org/blog/france-antai-amendes-fine-payment-suspended": {
+    "title": "France suspends online fine payments after ANSSI confirms compromise",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T12:52:34+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51048950": {
+    "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T12:47:03+00:00"
+  },
+  "https://twitter.com/ky__zo/status/2136193907243286847": {
+    "title": "Opus disagreed with my decisions changed my project and lied about it",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T12:45:18+00:00"
+  },
+  "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh": {
+    "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T12:36:02+00:00"
+  },
+  "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster": {
+    "title": "How Perplexity made sessions faster",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T12:30:48+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm": {
+    "title": "When can you retire a signing algorithm?",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T12:30:00+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt": {
+    "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/python-magic-methods": {
+    "title": "Quiz: Python's Magic Methods: Leverage Their Power in Your Classes",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/python-bindings-overview": {
+    "title": "Quiz: Python Bindings: Calling C or C++ From Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T12:00:00+00:00"
+  },
+  "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html": {
+    "title": "Trying Nuance Audio's Glasses",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T11:39:20+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": {
+    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T11:31:54+00:00"
+  },
+  "https://japan.kfc.co.jp/news_release/8208": {
+    "title": "KFC Japan breach exposes up to 17.45M app accounts",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T11:12:12+00:00"
+  },
+  "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure": {
+    "title": "CollectWise (YC F24) Is Hiring",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T07:01:20+00:00"
+  },
+  "https://www.phoronix.com/news/SVT-AV2-0.1": {
+    "title": "SVT-AV2 v0.1 Tagged As First Official Release",
+    "source": "Phoronix",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T07:00:00+00:00"
+  },
+  "https://meetevenlab.vercel.app": {
+    "title": "Evenlab, a new color space",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T05:54:30+00:00"
+  },
+  "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail": {
+    "title": "A Markdown file isn’t a guardrail",
+    "source": "Stack Overflow Blog",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T05:40:00+00:00"
+  },
+  "https://twitter.com/wufang40615703/status/2136311263143874671": {
+    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T05:34:38+00:00"
+  },
+  "https://www.phoronix.com/news/Happy-Holidays-2026": {
+    "title": "Happy Holidays 2026",
+    "source": "Phoronix",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T05:00:01+00:00"
+  },
+  "https://www.phoronix.com/news/Distrobox-2.0-Released": {
+    "title": "Distrobox 2.0 Released Following Rewrite In Go",
+    "source": "Phoronix",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T05:00:00+00:00"
+  },
+  "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now": {
+    "title": "Anacron was backdoored, what now",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T03:05:17+00:00"
+  },
+  "https://nithinbekal.com/posts/ruby-4-1": {
+    "title": "What's New in Ruby 4.1",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-25T02:58:54+00:00"
+  },
+  "https://realpython.com/python-tuple": {
+    "title": "Python's tuple Data Type: A Deep Dive With Examples",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-24T14:00:00+00:00"
+  },
+  "https://realpython.com/python-profiling": {
+    "title": "Profiling in Python: How to Find Performance Bottlenecks",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-24T14:00:00+00:00"
+  },
+  "https://realpython.com/python-lbyl-vs-eafp": {
+    "title": "LBYL vs EAFP: Preventing or Handling Errors in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-24T14:00:00+00:00"
+  },
+  "https://realpython.com/python-is-identity-vs-equality": {
+    "title": "Python != Is Not is not: Comparing Objects in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-24T14:00:00+00:00"
+  },
+  "https://realpython.com/python-generate-qr-code": {
+    "title": "Generate Beautiful QR Codes With Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-24T14:00:00+00:00"
+  },
+  "https://realpython.com/if-name-main-python": {
+    "title": "What Does if __name__ == \"__main__\" Do in Python?",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-24T14:00:00+00:00"
+  },
+  "https://realpython.com/docker-continuous-integration": {
+    "title": "Build Robust Continuous Integration With Docker and Friends",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-24T14:00:00+00:00"
+  },
+  "https://realpython.com/django-pytest-fixtures": {
+    "title": "How to Provide Test Fixtures for Django Models in pytest",
+    "source": "Real Python",
+    "first_seen": "2026-12-25T16:02:35.190997+00:00",
+    "published": "2026-12-24T14:00:00+00:00"
   }
 }
