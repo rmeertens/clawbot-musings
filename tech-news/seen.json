@@ -146984,5 +146984,107 @@
     "source": "Simon Willison",
     "first_seen": "2026-12-26T15:23:22.389646+00:00",
     "published": "2026-12-25T08:57:27+00:00"
+  },
+  "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html": {
+    "title": "The Art of the Holzhausen",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T23:19:56+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Workqueue": {
+    "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+    "source": "Phoronix",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T23:11:06+00:00"
+  },
+  "https://blog.colelabs.dev/posts/irs-solving-part1": {
+    "title": "Can AI Do Your Taxes? Not Quite Yet",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T22:49:13+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51067585": {
+    "title": "Ask HN: Is your 3D printer worth the time and money for you?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T22:31:45+00:00"
+  },
+  "https://obsidian.md/2026": {
+    "title": "State of Obsidian 2026",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T21:54:54+00:00"
+  },
+  "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi": {
+    "title": "Reflections on Gandhi (1949)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T21:38:21+00:00"
+  },
+  "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": {
+    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T21:18:28+00:00"
+  },
+  "https://github.com/RavenscarAI/WholeChip": {
+    "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T21:03:07+00:00"
+  },
+  "https://ukpirateradio.co.uk": {
+    "title": "UK Pirate Radio – Archive of British pirate radio stations",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T20:44:20+00:00"
+  },
+  "https://rysana.com/ftlc": {
+    "title": "C/C++: Faster Than Light Compiler",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T20:23:20+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-NTFS": {
+    "title": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
+    "source": "Phoronix",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T19:55:00+00:00"
+  },
+  "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": {
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T17:35:31+00:00"
+  },
+  "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T16:19:19+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51061881": {
+    "title": "Tell HN: Everyone is building something and no one is using anything",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T15:10:46+00:00"
+  },
+  "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr": {
+    "title": "London's facial recognition cameras blur the lines between security and privacy",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T11:10:31+00:00"
+  },
+  "https://en.wikipedia.org/wiki/Logic_Theorist": {
+    "title": "Logic Theorist",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T10:52:03+00:00"
+  },
+  "https://moonotype.jross.dev": {
+    "title": "Moonotype: A font that runs Lua",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T00:12:36.550313+00:00",
+    "published": "2026-12-26T08:22:22+00:00"
   }
 }
