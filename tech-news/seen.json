@@ -147086,5 +147086,215 @@
     "source": "Hacker News (front)",
     "first_seen": "2026-12-27T00:12:36.550313+00:00",
     "published": "2026-12-26T08:22:22+00:00"
+  },
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T15:01:07+00:00"
+  },
+  "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work": {
+    "title": "Rust's LLM policy doesn't work",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T14:29:52+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51073954": {
+    "title": "Ask HN: What software is made by humans?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T14:08:15+00:00"
+  },
+  "https://realpython.com/python-ai-neural-network": {
+    "title": "Python AI: How to Build a Neural Network & Make Predictions",
+    "source": "Real Python",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T14:00:00+00:00"
+  },
+  "https://realpython.com/polars-python": {
+    "title": "Python Polars: A Lightning-Fast DataFrame Library",
+    "source": "Real Python",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T14:00:00+00:00"
+  },
+  "https://realpython.com/pandas-plot-python": {
+    "title": "Plot With pandas: Python Data Visualization for Beginners",
+    "source": "Real Python",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T14:00:00+00:00"
+  },
+  "https://realpython.com/generative-adversarial-networks": {
+    "title": "Generative Adversarial Networks: Build Your First Models",
+    "source": "Real Python",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T14:00:00+00:00"
+  },
+  "https://realpython.com/flask-project": {
+    "title": "Flask Project Structure: Build a Scalable Web App",
+    "source": "Real Python",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T14:00:00+00:00"
+  },
+  "https://tinyapps.org": {
+    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T13:45:12+00:00"
+  },
+  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": {
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T13:29:24+00:00"
+  },
+  "https://www.phoronix.com/news/APITrace-15.0-Released": {
+    "title": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
+    "source": "Phoronix",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T13:27:10+00:00"
+  },
+  "https://www.phoronix.com/news/GCC-LLM-Skills": {
+    "title": "GCC LLM Skills To Help Open-Source Compiler Developers",
+    "source": "Phoronix",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T13:17:55+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51073273": {
+    "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T12:48:39+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/27/git-repos-static": {
+    "title": "Publishing Git repos with a static site generator",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T12:25:25+00:00"
+  },
+  "https://realpython.com/quizzes/simpy-simulating-with-python": {
+    "title": "Quiz: SimPy: Simulating Real-World Processes With Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T12:00:00+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": {
+    "title": "Endings and Beginnings",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T11:54:04+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks": {
+    "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
+    "source": "Phoronix",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T11:37:41+00:00"
+  },
+  "https://www.phoronix.com/news/dav1d-1.6-Released": {
+    "title": "Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs",
+    "source": "Phoronix",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T11:18:30+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-Perf-Tools": {
+    "title": "Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids & Nova Lake",
+    "source": "Phoronix",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T11:11:27+00:00"
+  },
+  "https://eprint.iacr.org/2026/3595": {
+    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T11:10:56+00:00"
+  },
+  "https://www.phoronix.com/news/Asahi-Linux-EOY2026": {
+    "title": "Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3",
+    "source": "Phoronix",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T11:00:46+00:00"
+  },
+  "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone": {
+    "title": "He was one of the World's most wanted men. So he bought a west African country",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T10:48:46+00:00"
+  },
+  "https://asahilinux.org/2026/12/progress-report-7-4": {
+    "title": "Asahi Linux Progress Linux 7.4",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T10:13:54+00:00"
+  },
+  "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026": {
+    "title": "Full Birch and Swinnerton-Dyer Conjecture",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T10:10:21+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/27/hn-51072289": {
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T10:05:56+00:00"
+  },
+  "https://www.nippon.com/en/articles/-/58275": {
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T09:16:39+00:00"
+  },
+  "https://jbkempf.com/blog/2026/dav1d-1.6.0": {
+    "title": "Dav1d 1.6.0 Concorde",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T06:48:48+00:00"
+  },
+  "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": {
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T04:46:00+00:00"
+  },
+  "https://tianxingwu.github.io/pages/WorldFlow": {
+    "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T04:36:46+00:00"
+  },
+  "https://dither-lang.netlify.app": {
+    "title": "Dither is a programming language for creative coding",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T03:57:34+00:00"
+  },
+  "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and": {
+    "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T03:47:52+00:00"
+  },
+  "https://www.phoronix.com/news/Shotcut-27.1-Alpha": {
+    "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+    "source": "Phoronix",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T01:28:20+00:00"
+  },
+  "https://blog.python.org/2026/12/spe-refresh": {
+    "title": "Modernising speed.python.org",
+    "source": "Python Insider",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-27T00:00:00+00:00"
+  },
+  "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview": {
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-26T20:01:22+00:00"
+  },
+  "https://twitter.com/gandamu_ml/status/2136341459129565560": {
+    "title": "Neural nets, fluids and splats on a 1988 console [video]",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-27T15:45:46.008180+00:00",
+    "published": "2026-12-26T16:54:35+00:00"
   }
 }
