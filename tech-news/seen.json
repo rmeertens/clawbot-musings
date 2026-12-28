@@ -147374,5 +147374,371 @@
     "source": "Hacker News (front)",
     "first_seen": "2026-12-28T00:22:35.272180+00:00",
     "published": "2026-12-27T10:48:46+00:00"
+  },
+  "https://thenewstack.io/openssh-ai-vulnerability-scanner": {
+    "title": "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
+    "source": "The New Stack",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T18:44:24+00:00"
+  },
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": {
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T18:06:20+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": {
+    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T18:05:17+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": {
+    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T17:08:11+00:00"
+  },
+  "https://grafana.com/blog/grafana-labs-top-10-moments-of-2026": {
+    "title": "Grafana Labs: Top 10 moments of 2026",
+    "source": "Grafana Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T17:06:02+00:00"
+  },
+  "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac": {
+    "title": "File descriptors with strings attached",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T17:03:47+00:00"
+  },
+  "https://lava.security/blog/ansible-galaxy-compromise": {
+    "title": "Major breach of Ansible's official registry",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T17:00:54+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized": {
+    "title": "Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T17:00:33+00:00"
+  },
+  "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community": {
+    "title": "Astryx: Building a Design System With the Community",
+    "source": "Meta Engineering",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T17:00:17+00:00"
+  },
+  "https://github.com/fournarin/claymation": {
+    "title": "Claymation with Three.js",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:52:49+00:00"
+  },
+  "https://www.phoronix.com/review/apple-m6-macos-linux": {
+    "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+    "source": "Phoronix",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:51:43+00:00"
+  },
+  "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4": {
+    "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "source": "Netflix Tech Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:47:45+00:00"
+  },
+  "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban": {
+    "title": "Geoffrey Hinton wants open weights banned",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:47:41+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades": {
+    "title": "Keep logical replication slots across RDS for PostgreSQL upgrades",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:36:23+00:00"
+  },
+  "https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch": {
+    "title": "Monitor Amazon MWAA database health using Amazon CloudWatch",
+    "source": "AWS Big Data Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:32:53+00:00"
+  },
+  "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more": {
+    "title": "How Meta’s Andromeda Evaluates More Than a Billion Ads per Second",
+    "source": "ByteByteGo",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:30:59+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": {
+    "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:30:45+00:00"
+  },
+  "https://lwn.net/Articles/1114754": {
+    "title": "[$] File descriptors with strings attached",
+    "source": "LWN.net",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:15:06+00:00"
+  },
+  "https://thenewstack.io/human-code-review-2027": {
+    "title": "Human code review may not survive 2027",
+    "source": "The New Stack",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:01:00+00:00"
+  },
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": {
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "source": "Google AI Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:00:00+00:00"
+  },
+  "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": {
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "source": "GitHub Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T16:00:00+00:00"
+  },
+  "https://www.qbasically.com": {
+    "title": "QBasically",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T15:40:59+00:00"
+  },
+  "https://lwn.net/Articles/1116736": {
+    "title": "OpenSSH 10.7 released",
+    "source": "LWN.net",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T15:12:20+00:00"
+  },
+  "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol": {
+    "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+    "source": "Stack Overflow Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T15:00:00+00:00"
+  },
+  "https://thenewstack.io/agentic-ai-security-data": {
+    "title": "The biggest barrier to agentic AI will be security data, not intelligence",
+    "source": "The New Stack",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:32:00+00:00"
+  },
+  "https://lwn.net/Articles/1116733": {
+    "title": "Security updates for Monday",
+    "source": "LWN.net",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:12:43+00:00"
+  },
+  "https://www.phoronix.com/news/OpenSSH-10.7-Released": {
+    "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
+    "source": "Phoronix",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:01:48+00:00"
+  },
+  "https://realpython.com/python-toml": {
+    "title": "Python and TOML: Read, Write, and Configure With tomllib",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:00:00+00:00"
+  },
+  "https://realpython.com/python-raise-exception": {
+    "title": "Python's raise: Effectively Raising Exceptions in Your Code",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:00:00+00:00"
+  },
+  "https://realpython.com/python-maze-solver": {
+    "title": "Build a Maze Solver in Python Using Graphs",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:00:00+00:00"
+  },
+  "https://realpython.com/python-mappings": {
+    "title": "Python Mappings: A Comprehensive Guide",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:00:00+00:00"
+  },
+  "https://realpython.com/python-keyboard-input": {
+    "title": "How to Read User Input From the Keyboard in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:00:00+00:00"
+  },
+  "https://realpython.com/python-init-py": {
+    "title": "What Is Python's __init__.py For?",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:00:00+00:00"
+  },
+  "https://realpython.com/installable-django-app": {
+    "title": "How to Write an Installable Django App",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:00:00+00:00"
+  },
+  "https://realpython.com/image-processing-with-the-python-pillow-library": {
+    "title": "Image Processing With the Python Pillow Library",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:00:00+00:00"
+  },
+  "https://realpython.com/full-stack-python": {
+    "title": "Full Stack Python: Why JavaScript Is Worth Learning",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:00:00+00:00"
+  },
+  "https://realpython.com/conway-game-of-life-python": {
+    "title": "Build Conway's Game of Life With Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T14:00:00+00:00"
+  },
+  "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g": {
+    "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T13:38:58+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics": {
+    "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
+    "source": "Phoronix",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T13:24:40+00:00"
+  },
+  "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal": {
+    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T13:07:00+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft": {
+    "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
+    "source": "Phoronix",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T13:05:59+00:00"
+  },
+  "https://fastapi.tiangolo.com/tutorial/mcp": {
+    "title": "FastAPI now supports MCP (powered by FastMCP)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T12:43:26+00:00"
+  },
+  "https://somebodygpt.com": {
+    "title": "SomebodyGPT – Humans Replace AI",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T12:39:41+00:00"
+  },
+  "https://twitter.com/centendwiz/status/2137249654743941211": {
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T12:36:17+00:00"
+  },
+  "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html": {
+    "title": "Backdoor in Debian Linux",
+    "source": "Schneier on Security",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T12:03:41+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api": {
+    "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/python-keywords": {
+    "title": "Quiz: Python Keywords: An Introduction",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/python-development-visual-studio-code": {
+    "title": "Quiz: Python Development in Visual Studio Code",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/full-stack-python": {
+    "title": "Quiz: Full Stack Python: Why JavaScript Is Worth Learning",
+    "source": "Real Python",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T12:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/AV2-Vulkan": {
+    "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+    "source": "Phoronix",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T11:22:35+00:00"
+  },
+  "https://www.sciencedaily.com/releases/2026/12/261220203223.htm": {
+    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T11:09:37+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-LoongArch": {
+    "title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
+    "source": "Phoronix",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T11:09:00+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-7.5-F2FS": {
+    "title": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
+    "source": "Phoronix",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T10:56:30+00:00"
+  },
+  "https://david.alvarezrosa.com/posts/exploring-cpu-caches": {
+    "title": "Exploring CPU Caches",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T10:30:31+00:00"
+  },
+  "https://www.nethack.org/common/index.html": {
+    "title": "NetHack 5.0.1",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T09:21:31+00:00"
+  },
+  "https://www.andyrdt.com/posts/joining-thinking-machines": {
+    "title": "Joining Thinking Machines",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T08:42:48+00:00"
+  },
+  "https://alexandershov.github.io/playing-chess-with-astra-and-fable": {
+    "title": "Playing chess with Astra and Fable",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T08:31:20+00:00"
+  },
+  "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners": {
+    "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+    "source": "Google Cloud Blog",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T08:00:00+00:00"
+  },
+  "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1": {
+    "title": "US launches airstrikes on Cuba",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T07:39:31+00:00"
+  },
+  "https://it.arizona.edu/incident": {
+    "title": "University of Arizona Systems Down After Cybersecurity Incident",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T03:45:35+00:00"
+  },
+  "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010": {
+    "title": "Writing Leads to Thinking",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-28T19:31:16.586694+00:00",
+    "published": "2026-12-28T02:59:06+00:00"
   }
 }
