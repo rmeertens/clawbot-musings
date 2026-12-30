@@ -148148,5 +148148,209 @@
     "source": "Databricks Blog",
     "first_seen": "2026-12-29T16:51:32.495409+00:00",
     "published": "2026-12-28T23:23:59+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/30/jarvis": {
+    "title": "Jarvis",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-30T01:28:11+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/30/amos-wenger": {
+    "title": "Quoting Amos Wenger",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-30T01:19:23+00:00"
+  },
+  "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html": {
+    "title": "ChatGPT Is Not Your Friend",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-30T01:09:28+00:00"
+  },
+  "https://www.phoronix.com/news/ReactOS-2026-Arbiter": {
+    "title": "ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware & Driver Fixes",
+    "source": "Phoronix",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-30T00:45:43+00:00"
+  },
+  "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6": {
+    "title": "Oooops they did it again",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-30T00:04:58+00:00"
+  },
+  "https://matklad.github.io/2026/12/30/history-of-human-condition.html": {
+    "title": "A Brief History of Human Condition",
+    "source": "matklad",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-30T00:00:00+00:00"
+  },
+  "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com": {
+    "title": "Happy 17th Birthday to Krebsonsecurity.com",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T23:33:38+00:00"
+  },
+  "https://thenewstack.io/vercel-sdk-event-loop": {
+    "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
+    "source": "The New Stack",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T22:55:45+00:00"
+  },
+  "https://hkattelu.com/blog/why-is-everyone-making-the-same-game": {
+    "title": "Why is everyone making the same game?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T22:09:08+00:00"
+  },
+  "https://fasterthanli.me/articles/where-to-find-me-2027": {
+    "title": "Where to find me",
+    "source": "fasterthanli.me",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T22:07:00+00:00"
+  },
+  "https://boppreh.com/strings": {
+    "title": "String operations are evil",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T21:29:12+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51109767": {
+    "title": "Ask HN: Best short but information dense books?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T20:50:58+00:00"
+  },
+  "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": {
+    "title": "Datasette video advent calendar retrospective",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T20:24:35+00:00"
+  },
+  "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally": {
+    "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+    "source": "Databricks Blog",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T20:22:38+00:00"
+  },
+  "https://www.openwall.com/lists/oss-security/2026/12/29/9": {
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T20:17:47+00:00"
+  },
+  "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built": {
+    "title": "How Postgres Gets Developed",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T20:16:18+00:00"
+  },
+  "https://tech.marksblogg.com/american-solar-farms-v3.html": {
+    "title": "5.4M Solar Panels",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T20:13:52+00:00"
+  },
+  "https://wakefield.co/research/glibc-local-privilege-escalation": {
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T20:01:30+00:00"
+  },
+  "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal": {
+    "title": "We have forgotten that privacy is a means, not a goal [video]",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T19:14:09+00:00"
+  },
+  "https://pentester.ca/blog/troomi": {
+    "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T19:11:52+00:00"
+  },
+  "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput": {
+    "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "source": "Kubernetes Blog",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T18:30:00+00:00"
+  },
+  "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus": {
+    "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+    "source": "PyTorch Blog",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T17:55:00+00:00"
+  },
+  "https://thenewstack.io/diy-ai-sre-limits": {
+    "title": "Should you still roll your own AI SRE?",
+    "source": "The New Stack",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T17:28:17+00:00"
+  },
+  "https://thenewstack.io/opencode-code-mode-api": {
+    "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
+    "source": "The New Stack",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T17:26:10+00:00"
+  },
+  "https://theblazehen.github.io/texfont": {
+    "title": "TexFont: A font that typesets LaTeX",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T17:13:12+00:00"
+  },
+  "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c": {
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T17:06:32+00:00"
+  },
+  "https://380kv.eu": {
+    "title": "Europe's Electricity, Live",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T16:56:17+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": {
+    "title": "Reuse Layer: What compounds when AI engineers leave the room",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T16:52:04+00:00"
+  },
+  "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch": {
+    "title": "Small, quirky, needy: building language models from scratch [video]",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T16:30:26+00:00"
+  },
+  "https://thenewstack.io/opencode-blood-web-framework": {
+    "title": "Meet Blood, the new programming language from the company behind OpenCode",
+    "source": "The New Stack",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T16:00:00+00:00"
+  },
+  "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers": {
+    "title": "The next wave of software innovation will come from removing layers",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T15:33:56+00:00"
+  },
+  "https://john-leitch.github.io/win31.html": {
+    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T15:16:26+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": {
+    "title": "60 of our biggest announcements in 2026",
+    "source": "Google AI Blog",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T15:00:00+00:00"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": {
+    "title": "The latest AI news we announced in December 2026",
+    "source": "Google AI Blog",
+    "first_seen": "2026-12-30T01:43:07.843307+00:00",
+    "published": "2026-12-29T15:00:00+00:00"
   }
 }
