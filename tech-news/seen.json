@@ -148802,5 +148802,305 @@
     "source": "Hacker News (front)",
     "first_seen": "2026-12-31T01:24:21.114750+00:00",
     "published": "2026-12-30T15:14:09+00:00"
+  },
+  "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the": {
+    "title": "The Hidden Infrastructure of the Internet",
+    "source": "ByteByteGo",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T16:31:08+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/query-apache-iceberg-and-parquet-data-from-amazon-aurora-postgresql": {
+    "title": "Query Apache Iceberg and Parquet data from Amazon Aurora PostgreSQL",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T15:41:02+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore": {
+    "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T15:38:20+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore": {
+    "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T15:38:00+00:00"
+  },
+  "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026": {
+    "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T15:23:33+00:00"
+  },
+  "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public": {
+    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T15:09:24+00:00"
+  },
+  "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T15:01:25+00:00"
+  },
+  "https://lwn.net/Articles/1117144": {
+    "title": "Niri 26.12 Released",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:58:42+00:00"
+  },
+  "https://dr-knz.net/ha": {
+    "title": "Home Assistant, beyond the light switch",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:51:14+00:00"
+  },
+  "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html": {
+    "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:48:13+00:00"
+  },
+  "https://www.phoronix.com/news/Top-Linux-News-2026": {
+    "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:35:38+00:00"
+  },
+  "https://www.phoronix.com/news/Debian-On-Fuchsia": {
+    "title": "Experimental Project Gets Debian User-Space Running On Google's Fuchsia",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:27:51+00:00"
+  },
+  "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac": {
+    "title": "\"Good Enough\" Local Inference on Mac",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:04:36+00:00"
+  },
+  "https://lwn.net/Articles/1117143": {
+    "title": "Security updates for Thursday",
+    "source": "LWN.net",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:03:58+00:00"
+  },
+  "https://realpython.com/python-type-hints-multiple-types": {
+    "title": "How to Use Type Hints for Multiple Return Types in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:00:00+00:00"
+  },
+  "https://realpython.com/python-string-concatenation": {
+    "title": "Efficient String Concatenation in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:00:00+00:00"
+  },
+  "https://realpython.com/python-parallel-processing": {
+    "title": "Bypassing the GIL for Parallel Processing in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:00:00+00:00"
+  },
+  "https://realpython.com/python-packages": {
+    "title": "Python Packages: Five Real Python Favorites",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:00:00+00:00"
+  },
+  "https://realpython.com/python-ellipsis": {
+    "title": "When Do You Use an Ellipsis in Python?",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:00:00+00:00"
+  },
+  "https://realpython.com/python-all-attribute": {
+    "title": "Python's __all__: Packages, Modules, and Wildcard Imports",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:00:00+00:00"
+  },
+  "https://realpython.com/ollama-python": {
+    "title": "How to Integrate Local LLMs With Ollama and Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:00:00+00:00"
+  },
+  "https://realpython.com/lego-model-view-controller-python": {
+    "title": "Model-View-Controller (MVC) in Python Web Apps: Explained With Lego",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:00:00+00:00"
+  },
+  "https://realpython.com/flask-database": {
+    "title": "Enhance Your Flask Web Project With a Database",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:00:00+00:00"
+  },
+  "https://realpython.com/creating-modifying-pdf": {
+    "title": "Create and Modify PDF Files in Python",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T14:00:00+00:00"
+  },
+  "https://ghuntley.com/quine": {
+    "title": "9,502 programming languages in one self-reproducing loop",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T13:55:13+00:00"
+  },
+  "https://claude-safety-audit.hambonethewise.workers.dev": {
+    "title": "Unrequested \"safety\" changes by Claude",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T13:49:01+00:00"
+  },
+  "https://twitter.com/casper_hansen_/status/2138353458055131327": {
+    "title": "Kimi 3.2 Flash (332B)",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T13:13:51+00:00"
+  },
+  "https://leejo.github.io/2026/12/31/liability": {
+    "title": "Maybe We're All a Bit Liable?",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T13:07:42+00:00"
+  },
+  "https://www.construction-physics.com/p/the-federal-government-should-do": {
+    "title": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+    "source": "Construction Physics",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T13:02:34+00:00"
+  },
+  "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256": {
+    "title": "Goodbye EC-256",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T12:59:39+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51131916": {
+    "title": "4chan has now banned real pornography site-wide",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T12:31:39+00:00"
+  },
+  "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html": {
+    "title": "Performance Prompts",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T12:15:39+00:00"
+  },
+  "https://realpython.com/quizzes/python-t-strings": {
+    "title": "Quiz: Python 3.14: Template Strings (T-Strings)",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T12:00:00+00:00"
+  },
+  "https://realpython.com/quizzes/python-inner-functions-video": {
+    "title": "Quiz: Python Inner Functions",
+    "source": "Real Python",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T12:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection": {
+    "title": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T11:59:23+00:00"
+  },
+  "https://www.phoronix.com/news/ReactOS-Layered-Windows": {
+    "title": "ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T11:38:01+00:00"
+  },
+  "https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct": {
+    "title": "NVIDIA VA-API Driver \"Ultra Direct Edition\" Brings Zero-Copy Decoding, No CUDA",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T11:30:19+00:00"
+  },
+  "https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5": {
+    "title": "Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T11:15:50+00:00"
+  },
+  "https://fedia.io/m/fediverse@lemmy.world/t/4716636": {
+    "title": "I just stole $960 from the lemmy.1095.me spambots",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T11:11:00+00:00"
+  },
+  "https://news.ycombinator.com/item?id=51130763": {
+    "title": "Tell HN: Happy New Year",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T10:11:24+00:00"
+  },
+  "https://stopartex.com/ttps": {
+    "title": "ARTEX attacks and how to stop them",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T09:42:04+00:00"
+  },
+  "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite": {
+    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T09:16:33+00:00"
+  },
+  "https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+    "title": "Claude Sift Beacon Evidence",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T08:50:46+00:00"
+  },
+  "https://github.com/sunmodza/picgrep": {
+    "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T07:55:34+00:00"
+  },
+  "https://f-droid.org/packages/org.chromium.chrome.fdroid": {
+    "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T07:49:12+00:00"
+  },
+  "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI": {
+    "title": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T02:36:00+00:00"
+  },
+  "https://www.phoronix.com/news/Top-Phoronix-Articles-2026": {
+    "title": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T01:46:46+00:00"
+  },
+  "https://www.thoughtworks.com/insights/articles/open_weight_AI_models_in_software_delivery": {
+    "title": "Open-weight AI models in software delivery",
+    "source": "ThoughtWorks",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T00:00:00+00:00"
+  },
+  "https://astro.build/blog/whats-new-december-2026": {
+    "title": "What's new in Astro - December 2026",
+    "source": "Astro Blog",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-31T00:00:00+00:00"
+  },
+  "http://www.micahlerner.com/2026/12/30/getting-back-to-writing.html": {
+    "title": "Getting back to writing",
+    "source": "Micah Lerner",
+    "first_seen": "2026-12-31T16:50:49.139102+00:00",
+    "published": "2026-12-30T08:00:00+00:00"
   }
 }
