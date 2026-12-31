@@ -148592,5 +148592,215 @@
     "source": "Neon Blog",
     "first_seen": "2026-12-30T16:39:42.202424+00:00",
     "published": "2026-12-29T12:00:00+00:00"
+  },
+  "https://thenewstack.io/github-stars-ai-agents": {
+    "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+    "source": "The New Stack",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-31T00:16:29+00:00"
+  },
+  "https://www.phoronix.com/news/Box64-0.4.6-Released": {
+    "title": "Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-31T00:05:06+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": {
+    "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T23:30:18+00:00"
+  },
+  "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote": {
+    "title": "The Most Important Question of the Post-AI Era",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T23:16:43+00:00"
+  },
+  "https://xeiaso.net/blog/2026/anubis-steam-deck": {
+    "title": "How to install Anubis on SteamOS",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T23:00:52+00:00"
+  },
+  "https://csrc.nist.gov/projects/crypto-transitions": {
+    "title": "NIST – Cryptographic Algorithm Transitions",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T22:47:32+00:00"
+  },
+  "https://rgsilva.com/blog/ps2-nt": {
+    "title": "Running Windows NT on a PlayStation 2",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T22:37:27+00:00"
+  },
+  "https://arxiv.org/abs/2612.40127": {
+    "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T22:34:47+00:00"
+  },
+  "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography": {
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T22:10:02+00:00"
+  },
+  "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html": {
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T22:09:49+00:00"
+  },
+  "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html": {
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T21:55:29+00:00"
+  },
+  "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub": {
+    "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+    "source": "CNCF Blog",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T21:45:28+00:00"
+  },
+  "https://www.phoronix.com/news/EndeavourOS-Triton": {
+    "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T21:08:16+00:00"
+  },
+  "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability": {
+    "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+    "source": "The New Stack",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T20:16:11+00:00"
+  },
+  "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html": {
+    "title": "RSS is the best social media network/platform/protocol, here's why",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T20:12:23+00:00"
+  },
+  "https://www.tgk.dev": {
+    "title": "Terminal Graphics Kit",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T19:51:05+00:00"
+  },
+  "https://aws.amazon.com/blogs/database/amazon-elasticache-reinvent-2026-recap": {
+    "title": "Amazon ElastiCache re:Invent 2026 recap",
+    "source": "AWS Database Blog",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T19:31:13+00:00"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": {
+    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+    "source": "AWS ML Blog",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T19:26:23+00:00"
+  },
+  "https://twitter.com/Scott_Helme/status/2138230239595503641": {
+    "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T18:58:40+00:00"
+  },
+  "https://www.phoronix.com/review/nvidia-nouveau-eoy2026": {
+    "title": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T18:45:55+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3": {
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T18:16:58+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2": {
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T18:16:43+00:00"
+  },
+  "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1": {
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 1",
+    "source": "AWS Architecture Blog",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T18:16:26+00:00"
+  },
+  "https://www.getoru.com/recall": {
+    "title": "Safety recall: Oru woodstove temperature monitors",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T18:06:46+00:00"
+  },
+  "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline": {
+    "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T17:52:33+00:00"
+  },
+  "https://chuck.is/usb-c": {
+    "title": "Down the USB-C rabbit hole",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T17:21:28+00:00"
+  },
+  "https://thenewstack.io/telegram-tinyasr-apache-license": {
+    "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+    "source": "The New Stack",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T17:18:12+00:00"
+  },
+  "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels": {
+    "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+    "source": "PyTorch Blog",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T17:00:07+00:00"
+  },
+  "https://ladybird.org/posts/windows-alpha": {
+    "title": "Ladybird is now available for Windows",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T16:50:14+00:00"
+  },
+  "https://thenewstack.io/no-claude-license-mitnc": {
+    "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+    "source": "The New Stack",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T16:42:24+00:00"
+  },
+  "https://www.phoronix.com/news/GNU-Hurd-Q3-2026": {
+    "title": "GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems",
+    "source": "Phoronix",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T16:39:00+00:00"
+  },
+  "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html": {
+    "title": "Vegetables are now half as nutritious than 60 years ago",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T16:38:42+00:00"
+  },
+  "https://www.jonathanlhuang.com/llms": {
+    "title": "How LLMs work, an intuitive and visual guide",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T16:38:29+00:00"
+  },
+  "https://github.com/xraymemory/shrooms.md": {
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T16:34:35+00:00"
+  },
+  "https://concordprotocol.org": {
+    "title": "Concord: End-to-end encrypted communities on Nostr",
+    "source": "Hacker News (front)",
+    "first_seen": "2026-12-31T01:24:21.114750+00:00",
+    "published": "2026-12-30T15:14:09+00:00"
   }
 }
