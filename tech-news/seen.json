@@ -149660,5 +149660,167 @@
     "source": "Hugging Face Blog",
     "first_seen": "2027-01-02T01:44:38.229410+00:00",
     "published": "2026-12-31T00:00:00+00:00"
+  },
+  "https://thenewstack.io/river-ai-beats-deepseek": {
+    "title": "River says its new AI model beats DeepSeek at coding — but you’ll need nearly 2 TB of GPU memory to run it",
+    "source": "The New Stack",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T15:30:00+00:00"
+  },
+  "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server": {
+    "title": "Old Dell Optiplex running 27B model at 15 tps",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T15:19:13+00:00"
+  },
+  "https://char.lt/blog/2027/01/on-weight-space-programming": {
+    "title": "I don't get the 'Weight-Space Programming' hype",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:31:53+00:00"
+  },
+  "https://vedtam.go.ro/blog/the-death-of-the-screen": {
+    "title": "The Death of the Screen, for the Better",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:11:25+00:00"
+  },
+  "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html": {
+    "title": "CP/M 2.2 on Physical Hardware",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:10:34+00:00"
+  },
+  "https://www.phoronix.com/news/Plasma-6.9-Locker-Less-RAM": {
+    "title": "KDE Plasma 6.9 Screen Locker Consuming Less RAM, Other Nice Improvements",
+    "source": "Phoronix",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:02:53+00:00"
+  },
+  "https://realpython.com/terminal-commands": {
+    "title": "The Terminal: First Steps and Useful Commands for Python Developers",
+    "source": "Real Python",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:00:00+00:00"
+  },
+  "https://realpython.com/python-wav-files": {
+    "title": "Reading and Writing WAV Files in Python",
+    "source": "Real Python",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:00:00+00:00"
+  },
+  "https://realpython.com/python-subprocess": {
+    "title": "The subprocess Module: Wrapping Programs With Python",
+    "source": "Real Python",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:00:00+00:00"
+  },
+  "https://realpython.com/python-string-contains-substring": {
+    "title": "How to Check if a Python String Contains a Substring",
+    "source": "Real Python",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:00:00+00:00"
+  },
+  "https://realpython.com/python-serialize-data": {
+    "title": "Serialize Your Data With Python",
+    "source": "Real Python",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:00:00+00:00"
+  },
+  "https://realpython.com/python-pycache": {
+    "title": "What Is the __pycache__ Folder in Python?",
+    "source": "Real Python",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:00:00+00:00"
+  },
+  "https://realpython.com/python-pass-by-reference": {
+    "title": "Pass by Reference in Python: Background and Best Practices",
+    "source": "Real Python",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:00:00+00:00"
+  },
+  "https://realpython.com/django-nginx-gunicorn": {
+    "title": "Securely Deploy a Django App With Gunicorn, Nginx, & HTTPS",
+    "source": "Real Python",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T14:00:00+00:00"
+  },
+  "https://www.phoronix.com/news/Mold-3.2": {
+    "title": "Mold 3.2 Released With Experimental MinGW-w64 Support, Windows ARM64 Program Linking",
+    "source": "Phoronix",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T13:44:40+00:00"
+  },
+  "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes": {
+    "title": "CoMaps release 2026.12.27 – Indoor maps",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T13:29:44+00:00"
+  },
+  "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15": {
+    "title": "Greece becomes first EU country to ban social media for children under 15",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T13:19:07+00:00"
+  },
+  "https://www.construction-physics.com/p/reading-list-010227": {
+    "title": "Reading List 01/02/27",
+    "source": "Construction Physics",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T13:01:58+00:00"
+  },
+  "https://42-decks.vercel.app": {
+    "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T12:08:03+00:00"
+  },
+  "https://realpython.com/quizzes/pandas-read-write-files": {
+    "title": "Quiz: pandas: How to Read and Write Files",
+    "source": "Real Python",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T12:00:00+00:00"
+  },
+  "https://data.pewdiepie.com": {
+    "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T11:58:16+00:00"
+  },
+  "https://simonwillison.net/2027/Jan/2/trivial": {
+    "title": "No more trivial problems",
+    "source": "Simon Willison",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T09:01:52+00:00"
+  },
+  "https://font.subf.dev?v=8": {
+    "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T08:15:53+00:00"
+  },
+  "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1": {
+    "title": "Blood language: More sweat and tears than proper benchmarking",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T05:49:21+00:00"
+  },
+  "https://ghost.hack.build": {
+    "title": "StarCraft Ghost Full Game Restored (Mostly)",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T04:13:42+00:00"
+  },
+  "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html": {
+    "title": "Stewart Brand has died",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-02T02:42:33+00:00"
+  },
+  "https://spacexsi.com/legal/terms-of-service": {
+    "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+    "source": "Hacker News (front)",
+    "first_seen": "2027-01-02T15:54:11.859715+00:00",
+    "published": "2027-01-01T21:44:14+00:00"
   }
 }
